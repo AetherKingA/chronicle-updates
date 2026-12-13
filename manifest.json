@@ -1,6 +1,14 @@
 {
-  "latest": "4.5.2",
+  "latest": "4.5.3",
   "versions": [
+    {
+      "version": "4.5.3",
+      "date": "2026-12-13",
+      "notes": "Add direct Book & Enter Rift Board button, enforce posted Rifts as open engine truth (plus Tier 5+ Concept law), clear underage warning after first Rift clear, stabilize hub board across sub-rooms, and lower anti-stall dwell threshold",
+      "url": "chronicle-4.5.3.zip",
+      "sha256": "cdac3605c3b0ce6b437c1f7dc85b05c059dced4ac4959b9e6e8865df38eabc76",
+      "size": 1451667
+    },
     {
       "version": "4.5.2",
       "date": "2026-12-13",
