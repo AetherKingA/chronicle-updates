@@ -1,6 +1,14 @@
 {
-  "latest": "4.1.0",
+  "latest": "4.1.1",
   "versions": [
+    {
+      "version": "4.1.1",
+      "date": "2026-12-13",
+      "notes": "v4.1.1: Fix Pass-1 role vs rank mismatch across all 4 worlds, enforce PoA Rift catalog Boss/Elite rank & weakness in Boss Chambers, and add monotonic Mind-scaled general multicasting (2-8 parallel weaves, never drops on Tier-up).",
+      "url": "chronicle-4.1.1.zip",
+      "sha256": "5de1e614e9d83e6be01e6b77bfa0e5a45cab7d801d983a8732c05d3174c987a3",
+      "size": 1397211
+    },
     {
       "version": "4.1.0",
       "date": "2026-12-13",
