@@ -1,6 +1,14 @@
 {
-  "latest": "3.2.0",
+  "latest": "3.2.1",
   "versions": [
+    {
+      "version": "3.2.1",
+      "date": "2026-12-13",
+      "notes": "Full HWFWM Books 1-13 canon & gameplay audit fix pass: fix BTDEM opening-prompt leak, advanceToHour:null clock bug, performCheck crash, dropped ripple inflections, combatEnded/auto-loot handoff, affordability & core/stone inventory exploits, Book 10 Core-user Gold wall, L3 Hex & Pallimustus HexMap, iconic Confluence recipes, Livaros/Draconian/racial lore, and portable shared book DB resolution.",
+      "url": "chronicle-3.2.1.zip",
+      "sha256": "3bfb9f688b424e8326e34c00642c72f20440486f1c55e3c541e436900e8eedf1",
+      "size": 1366154
+    },
     {
       "version": "3.2.0",
       "date": "2026-12-13",
