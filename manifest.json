@@ -1,6 +1,14 @@
 {
-  "latest": "4.1.1",
+  "latest": "4.1.2",
   "versions": [
+    {
+      "version": "4.1.2",
+      "date": "2026-12-13",
+      "notes": "Stability fixes: the engine now reads slightly malformed or cut-off DM replies safely, shows a note when it ignores something the DM sent, treats enemy ranks and fight endings consistently, and no longer misreads sentences like 'I won't flee' as retreats, attacks, purchases or essence-stone use.",
+      "url": "chronicle-4.1.2.zip",
+      "sha256": "7fd055a1926f46dc000f250fefe6f192454117f982be58512b864fe4749eda99",
+      "size": 1404559
+    },
     {
       "version": "4.1.1",
       "date": "2026-12-13",
