@@ -1,6 +1,14 @@
 {
-  "latest": "4.5.0",
+  "latest": "4.5.1",
   "versions": [
+    {
+      "version": "4.5.1",
+      "date": "2026-12-13",
+      "notes": "Fix Rift Delve Board starving out Tier+1/+2 Rifts and stopping fresh postings after 6+ cleared Rifts",
+      "url": "chronicle-4.5.1.zip",
+      "sha256": "d53bef526fad5d41dafaf170fc49b090f1096e5bd3cd90557481733b0cc77d55",
+      "size": 1449466
+    },
     {
       "version": "4.5.0",
       "date": "2026-12-13",
