@@ -1,6 +1,14 @@
 {
-  "latest": "4.2.0",
+  "latest": "4.3.0",
   "versions": [
+    {
+      "version": "4.3.0",
+      "date": "2026-12-13",
+      "notes": "Story jobs now use the top model for companions, rivals and starred favourites and step down automatically on plans without it; people can be starred in the Journal; three hidden long story arcs are written once per save.",
+      "url": "chronicle-4.3.0.zip",
+      "sha256": "82abcc41126f4073f06bcae00ff37ac77461d3274c355779ef9a50c846a4dc69",
+      "size": 1427596
+    },
     {
       "version": "4.2.0",
       "date": "2026-12-13",
