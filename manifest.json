@@ -1,6 +1,14 @@
 {
-  "latest": "4.1.2",
+  "latest": "4.2.0",
   "versions": [
+    {
+      "version": "4.2.0",
+      "date": "2026-12-13",
+      "notes": "The living world delivers reliably: background world events are held and retried instead of lost, the rumor mill is on, people in Path of Ascension change while you are away (the engine decides who died, quit, stalled or climbed), what you do for or to people changes where they end up, and close people send letters.",
+      "url": "chronicle-4.2.0.zip",
+      "sha256": "ba134db40f02c3d270d665c6326ceec6b038218d5a59402a53c5c09d50912ae9",
+      "size": 1421704
+    },
     {
       "version": "4.1.2",
       "date": "2026-12-13",
