@@ -1,6 +1,14 @@
 {
-  "latest": "3.3.0",
+  "latest": "4.0.0",
   "versions": [
+    {
+      "version": "4.0.0",
+      "date": "2026-12-13",
+      "notes": "v4.0.0: Cross-world engine hardening sweep (single post-solver turn delta, strict affordability/prepaid guards, single-authority combat/gambits, cross-world adapter & schema parity) + stale combat victory & Room-cleared kill-credit fixes.",
+      "url": "chronicle-4.0.0.zip",
+      "sha256": "acd25c8097a7e7823ce9af0008411b1713101bbeb42fda1aeb3640a5e13edd2d",
+      "size": 1390064
+    },
     {
       "version": "3.3.0",
       "date": "2026-12-13",
