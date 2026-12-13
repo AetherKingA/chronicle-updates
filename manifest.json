@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.0",
+  "latest": "4.7.1",
   "versions": [
+    {
+      "version": "4.7.1",
+      "date": "2026-12-14",
+      "notes": "Add PoA Tier-Gap Sense Reads (Book 4 Ch 18) and include unique rating key in public footprint and Ripple severity",
+      "url": "chronicle-4.7.1.zip",
+      "sha256": "90d8768d7ed589b7cf075af22a71f8543f50e68956f4aa256c8c56d5ee69b154",
+      "size": 1463582
+    },
     {
       "version": "4.7.0",
       "date": "2026-12-14",
