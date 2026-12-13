@@ -1,6 +1,14 @@
 {
-  "latest": "4.3.0",
+  "latest": "4.4.0",
   "versions": [
+    {
+      "version": "4.4.0",
+      "date": "2026-12-13",
+      "notes": "Your Concept is now forged from a phrase and a mental image and tailored to it, grows with the Tiers you carry it, can be re-tuned once per Tier, and can be bought as a potion that must be purged or fortified at Tier 15.",
+      "url": "chronicle-4.4.0.zip",
+      "sha256": "c1e3402738518942ac03d4256a95128a1ad007ee630fac6cb8bccd4232ddef3f",
+      "size": 1434952
+    },
     {
       "version": "4.3.0",
       "date": "2026-12-13",
