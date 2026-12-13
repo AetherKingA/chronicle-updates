@@ -1,6 +1,14 @@
 {
-  "latest": "3.2.2",
+  "latest": "3.2.3",
   "versions": [
+    {
+      "version": "3.2.3",
+      "date": "2026-12-13",
+      "notes": "Render **bold** and *italic* markdown cleanly in story prose instead of showing raw asterisks.",
+      "url": "chronicle-3.2.3.zip",
+      "sha256": "d3d8643481aca5b44af8c866ab72ce10d8824b05389d741b987eb1412e4d3406",
+      "size": 1367366
+    },
     {
       "version": "3.2.2",
       "date": "2026-12-13",
