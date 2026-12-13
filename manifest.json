@@ -1,6 +1,14 @@
 {
-  "latest": "4.6.1",
+  "latest": "4.7.0",
   "versions": [
+    {
+      "version": "4.7.0",
+      "date": "2026-12-14",
+      "notes": "Add fast Haiku structured combat intent parser + Pass-1 combatAction/preBuffSkill/absorbEssenceStones/training.pillars, 1-click Default Spell Shaping toggle (Standard/Shaped/Overcharged), strict private Talent Scanner booth prompt, Essence Stone itemsRemoved double-removal guard, Anomaly T1->T3 pairing, and permanent fuzz_invariants.js + test_intent_suite.js",
+      "url": "chronicle-4.7.0.zip",
+      "sha256": "73cc559c8cd368e41a218c8b015fca90f34140ab2e1fa2fc46f58b7cc61f4712",
+      "size": 1463272
+    },
     {
       "version": "4.6.1",
       "date": "2026-12-14",
