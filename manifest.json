@@ -1,6 +1,14 @@
 {
-  "latest": "4.4.4",
+  "latest": "4.5.0",
   "versions": [
+    {
+      "version": "4.5.0",
+      "date": "2026-12-13",
+      "notes": "Court, Noble Houses, Favors & Realm Feudal Hierarchy politics engine; ally/rival standing cascades, political social-check leverage, Ripple inflections, Journal Court UI, and planetKey fix",
+      "url": "chronicle-4.5.0.zip",
+      "sha256": "5da2113005313f877337159bed93674ab052e95a48db2b2dffe0682e82172241",
+      "size": 1449030
+    },
     {
       "version": "4.4.4",
       "date": "2026-12-13",
