@@ -1,6 +1,14 @@
 {
-  "latest": "4.4.2",
+  "latest": "4.4.3",
   "versions": [
+    {
+      "version": "4.4.3",
+      "date": "2026-12-13",
+      "notes": "v4.4.3: Inject PoA sci-fantasy tech guard & tone overlay into scenario_advisor and auto_showrunner so blueprints never emit medieval horse-carts/teamsters/hobnails, and expand PoA anachronism watchdog.",
+      "url": "chronicle-4.4.3.zip",
+      "sha256": "40f99cd9f2e74f76b577481e60595ef7569f98c4053b1ca33f397b8f4e219a59",
+      "size": 1435926
+    },
     {
       "version": "4.4.2",
       "date": "2026-12-13",
