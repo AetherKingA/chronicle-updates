@@ -1,6 +1,14 @@
 {
-  "latest": "3.2.5",
+  "latest": "3.3.0",
   "versions": [
+    {
+      "version": "3.3.0",
+      "date": "2026-12-13",
+      "notes": "Add 1-Click Pre-Flight Confirmation bar for large spends & multi-day skips, built-in GM Fix-It modal for instant in-game save adjustments (Credits, Essence, Pillars, Gear, Clocks, NPCs), and suppress silent pickup double-charges & PlayPen street-crime clocks.",
+      "url": "chronicle-3.3.0.zip",
+      "sha256": "69a31284c197f95ddb5ca7827e4e958568c330de1e50667c6a80c228c07ca66d",
+      "size": 1374578
+    },
     {
       "version": "3.2.5",
       "date": "2026-12-13",
