@@ -1,6 +1,14 @@
 {
-  "latest": "3.2.4",
+  "latest": "3.2.5",
   "versions": [
+    {
+      "version": "3.2.5",
+      "date": "2026-12-13",
+      "notes": "Add exact targetPct/trainUntilPct support to Train-to-Max solver (e.g. 85% or 90% without overshooting to 100%) and deterministically include Martial when training all pillars.",
+      "url": "chronicle-3.2.5.zip",
+      "sha256": "e622221c72ba924534d80c000f531ded56bfd39e04242d7a6af6769aa4b65d23",
+      "size": 1368379
+    },
     {
       "version": "3.2.4",
       "date": "2026-12-13",
