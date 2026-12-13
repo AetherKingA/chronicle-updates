@@ -1,6 +1,14 @@
 {
-  "latest": "3.2.3",
+  "latest": "3.2.4",
   "versions": [
+    {
+      "version": "3.2.4",
+      "date": "2026-12-13",
+      "notes": "Prevent false Exhausted fatigue during multi-day town trainUntilMax montages and support prepaid/pickup itemsAdded without double-charging custom orders.",
+      "url": "chronicle-3.2.4.zip",
+      "sha256": "9e9afa434fd655960578df37ef7bd069c0001d77d2d556059fffe7e5c0283600",
+      "size": 1367617
+    },
     {
       "version": "3.2.3",
       "date": "2026-12-13",
