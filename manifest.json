@@ -1,6 +1,14 @@
 {
-  "latest": "4.6.0",
+  "latest": "4.6.1",
   "versions": [
+    {
+      "version": "4.6.1",
+      "date": "2026-12-14",
+      "notes": "Allow combining self-buff (mobility/defense) with overcharged multicast + sword follow-up in one turn, match multicast before owned skill names, and accept overcharge/shape verb variants",
+      "url": "chronicle-4.6.1.zip",
+      "sha256": "62a47cba5be6517cc84200b5ac8b4bcbf3ffa66883daf16f25a354e580973f31",
+      "size": 1457808
+    },
     {
       "version": "4.6.0",
       "date": "2026-12-13",
