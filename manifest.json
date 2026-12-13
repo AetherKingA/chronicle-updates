@@ -1,6 +1,14 @@
 {
-  "latest": "4.4.0",
+  "latest": "4.4.1",
   "versions": [
+    {
+      "version": "4.4.1",
+      "date": "2026-12-13",
+      "notes": "v4.4.1: Fix [Flames And Wind of The Dancing Stars] codex type/description to Book 7 mobility body-enhancement and upgrade mobility skills into a real 3-round Speed-Up (+2 hex speed, +Evasion AC) + kinetic force multiplier (+3 hit, +25-45% strike dmg).",
+      "url": "chronicle-4.4.1.zip",
+      "sha256": "13515db1c35a7df17b744f149f9f9ff7535d289d84965e32ff904574799d6c86",
+      "size": 1435346
+    },
     {
       "version": "4.4.0",
       "date": "2026-12-13",
