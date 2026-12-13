@@ -1,6 +1,14 @@
 {
-  "latest": "4.4.3",
+  "latest": "4.4.4",
   "versions": [
+    {
+      "version": "4.4.4",
+      "date": "2026-12-13",
+      "notes": "v4.4.4: Centralize world tech & setting guards across ALL advisors (server.py + app.js) and complete cross-world getThemeGuard parity for PoA, BTDEM, Mark of the Fool, and HWFWM.",
+      "url": "chronicle-4.4.4.zip",
+      "sha256": "8d0689556498ca80a83ab1eb2b7f71419d0bf084832bf938bc55090adf48eb56",
+      "size": 1437728
+    },
     {
       "version": "4.4.3",
       "date": "2026-12-13",
