@@ -1,6 +1,14 @@
 {
-  "latest": "4.5.3",
+  "latest": "4.5.4",
   "versions": [
+    {
+      "version": "4.5.4",
+      "date": "2026-12-13",
+      "notes": "Defer due off-screen Ripples while inside an active Rift, enforce breakthrough Max HP floor across body50 reset, and log over-Tier Rift clears into worldMemory.publicFeats",
+      "url": "chronicle-4.5.4.zip",
+      "sha256": "e72aa85dbdab96ff6489ad5ea5192812276c43088f371df266ae51bd2f409863",
+      "size": 1452047
+    },
     {
       "version": "4.5.3",
       "date": "2026-12-13",
