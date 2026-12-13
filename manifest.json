@@ -1,6 +1,14 @@
 {
-  "latest": "3.2.1",
+  "latest": "3.2.2",
   "versions": [
+    {
+      "version": "3.2.2",
+      "date": "2026-12-13",
+      "notes": "Turn Act/Say into a persistent segmented mode toggle so Enter always sends in the active mode (with Ctrl+M to toggle and Ctrl+Enter for one-off opposite mode).",
+      "url": "chronicle-3.2.2.zip",
+      "sha256": "778893ec153f6203c3232116c1c2b7d119d27804d97afb963cc5df7e160193b4",
+      "size": 1367287
+    },
     {
       "version": "3.2.1",
       "date": "2026-12-13",
