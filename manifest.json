@@ -1,6 +1,14 @@
 {
-  "latest": "4.5.1",
+  "latest": "4.5.2",
   "versions": [
+    {
+      "version": "4.5.2",
+      "date": "2026-12-13",
+      "notes": "Honor explicit single/dual-pillar training focus in applyTrainingProgress, recognize Essence Crystal alias, and clarify Genesis Marrow Filter chip text (Body/Mana/Spirit)",
+      "url": "chronicle-4.5.2.zip",
+      "sha256": "7a5f6a345fa002c386282df00e0c9a4a187a1b30e2b55faafec25201468ec076",
+      "size": 1450193
+    },
     {
       "version": "4.5.1",
       "date": "2026-12-13",
