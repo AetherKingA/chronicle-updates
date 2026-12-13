@@ -1,6 +1,14 @@
 {
-  "latest": "4.0.0",
+  "latest": "4.0.1",
   "versions": [
+    {
+      "version": "4.0.1",
+      "date": "2026-12-13",
+      "notes": "v4.0.1: Floor Rift monsters to active Rift Tier, normalize 'normal/weak monster' ranks & re-evaluate trivial threat band each round for 1-turn Swift Clears, and add kill/slay/fight/clear verbs to combat detection.",
+      "url": "chronicle-4.0.1.zip",
+      "sha256": "3ab6754a4869d62c3cfc26d5fdac1f4956619b101b026f6262cbb15e5ca93851",
+      "size": 1390693
+    },
     {
       "version": "4.0.0",
       "date": "2026-12-13",
