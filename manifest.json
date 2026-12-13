@@ -1,6 +1,14 @@
 {
-  "latest": "4.4.1",
+  "latest": "4.4.2",
   "versions": [
+    {
+      "version": "4.4.2",
+      "date": "2026-12-13",
+      "notes": "v4.4.2: Recognize 'activate/trigger/use ... body/speed skill' phrasing in skill matching and chain 'rush forward to engage' into same-turn spellblade weapon strikes.",
+      "url": "chronicle-4.4.2.zip",
+      "sha256": "acb23a5d5df36631079176af1ac0cf72abeb2b2d4586462596a65da1a1a805ec",
+      "size": 1435494
+    },
     {
       "version": "4.4.1",
       "date": "2026-12-13",
