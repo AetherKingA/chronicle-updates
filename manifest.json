@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.1",
+  "latest": "4.7.2",
   "versions": [
+    {
+      "version": "4.7.2",
+      "date": "2026-12-14",
+      "notes": "Add per-pillar targetPcts support to exact Train-to-Target solver with 0 overshoot and natural-language clause parsing",
+      "url": "chronicle-4.7.2.zip",
+      "sha256": "9403940a755d47cbeb15d22a7e762332e9cad2b4ccc6c81b8e3e3f438bded929",
+      "size": 1464994
+    },
     {
       "version": "4.7.1",
       "date": "2026-12-14",
