@@ -1,6 +1,14 @@
 {
-  "latest": "4.5.5",
+  "latest": "4.6.0",
   "versions": [
+    {
+      "version": "4.6.0",
+      "date": "2026-12-13",
+      "notes": "Add Canon Essence Warding (99.9% cap with 1-click UI toggle and prose commands), overcharged/shaped multicast across all weaves, natural multicast & plural aimed-shot phrasing, narrative dodge out of hex telegraphs, wounded breakthrough HP/Mana floors, and Tier 12/14/15 spanning Rift board slots",
+      "url": "chronicle-4.6.0.zip",
+      "sha256": "736c6869e1d656d301367dce728b98578dfdc29989e34a639d459a2b440fdc5f",
+      "size": 1457065
+    },
     {
       "version": "4.5.5",
       "date": "2026-12-13",
