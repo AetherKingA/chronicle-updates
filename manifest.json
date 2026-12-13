@@ -1,6 +1,14 @@
 {
-  "latest": "4.0.1",
+  "latest": "4.1.0",
   "versions": [
+    {
+      "version": "4.1.0",
+      "date": "2026-12-13",
+      "notes": "v4.1.0: Same-spell Double-Cast (with Mana Control split rules & smart dual-targeting), Speed/Reach/Kiting tactical movement across all 4 worlds (slow melee foes cannot counter-swing when outpaced), and bounded tacticalEdge.",
+      "url": "chronicle-4.1.0.zip",
+      "sha256": "9b76878abe1dfe4f8d1c0f4c26b212d5ba3db976f95a534d8176edc01942c4cf",
+      "size": 1395203
+    },
     {
       "version": "4.0.1",
       "date": "2026-12-13",
