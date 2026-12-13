@@ -1,0 +1,125 @@
+{
+  "latest": "3.1.1",
+  "versions": [
+    {
+      "version": "3.1.1",
+      "date": "2026-12-13",
+      "notes": "Fix World Ripple chain fallthrough when escalateChainId does not match an existing chain, normalize steps/description/dueDay link aliases, and bundle PoA, BTDEM, and Mark of the Fool book canon databases.",
+      "url": "chronicle-3.1.1.zip",
+      "sha256": "b798e1b3561211d09b7f2be23e4d3dd269e125b8dbc18a9441c497661104411b",
+      "size": 40752117
+    },
+    {
+      "version": "3.1.0",
+      "date": "2026-12-13",
+      "notes": "Add automatic post-combat looting on real victories across PoA, BTDEM, and Mark of the Fool (tier-matched monster parts, cores, boss stones, humanoid spoils, carry-limit awareness, and zero Rift double-carving).",
+      "url": "chronicle-3.1.0.zip",
+      "sha256": "23d5a7e8bfbf8a6c67abaf0889b885de8f020e752c785a10a57ecf12c4b2a6aa",
+      "size": 1268743
+    },
+    {
+      "version": "3.0.9",
+      "date": "2026-12-13",
+      "notes": "Forbid prose-only monster/boss kills without engine combat or kills[], enforce stop-before-outcome on checks, and add runtime uncredited-prose-kill & contradictory-check watchdog.",
+      "url": "chronicle-3.0.9.zip",
+      "sha256": "5229c5d0b78f59f6a8d99568b91992dc4d5ffcabb4dd7458e3d2107353df1038",
+      "size": 1265121
+    },
+    {
+      "version": "3.0.8",
+      "date": "2026-12-13",
+      "notes": "Block transient Rift and dungeon rooms from LOD Fable Place promotion so Opus never invents persistent civic histories inside self-resetting Rifts.",
+      "url": "chronicle-3.0.8.zip",
+      "sha256": "b52d5fa9a11241d3327182dfc5d8c80572b69de48cc9804500455a0f840af2dc",
+      "size": 1263878
+    },
+    {
+      "version": "3.0.7",
+      "date": "2026-12-13",
+      "notes": "Fix WebView2 stale-version cache bug: send Cache-Control: no-store, no-cache, must-revalidate on all static HTML/JS/CSS responses in server.py so version upgrades never serve cached older index.html/app.js.",
+      "url": "chronicle-3.0.7.zip",
+      "sha256": "5ce651ef7c6403b4c7f3eba32fb25d8b70cd20e0ee993ad991dc64e6498ce849",
+      "size": 1263733
+    },
+    {
+      "version": "3.0.6",
+      "date": "2026-12-13",
+      "notes": "Enforce Path of Ascension full Rift-reset canon law (zero previous-delver tracks/scars/chalk inside fresh Rift instances; honor engine totalRooms).",
+      "url": "chronicle-3.0.6.zip",
+      "sha256": "dc9d0e85c5fe47a82abad8039877ba48cec60b03712897d35276301e893c39ab",
+      "size": 1263637
+    },
+    {
+      "version": "3.0.5",
+      "date": "2026-12-13",
+      "notes": "Add Imperial PlayPen Tier 20 Director / Tier 15 Deputy sovereignty law (Book 1 Ch 6, Book 8 Sec 29) and single-word sensory motif anti-repetition guard (prevents clove-style obsessions).",
+      "url": "chronicle-3.0.5.zip",
+      "sha256": "c72a9b0193c6dabab18461dcee680cc0f8174de02b16134f6a6cbce3eafcb45e",
+      "size": 1263220
+    },
+    {
+      "version": "3.0.4",
+      "date": "2026-12-13",
+      "notes": "Thematic & prose fidelity fix: restore world Tone Overlay and 2nd-person POV on Mode-2 dialogue turns, add universal Anachronism/Genre-Drift Watchdog (getThemeGuard + detectThemeDrift), fix fable_promoter purpose mismatch, curb prop-tic spam & micro-location Fables, remove door-banging velocity interruptions, honor player rest, and fix midnight awake-hour resets.",
+      "url": "chronicle-3.0.4.zip",
+      "sha256": "3cb69a3e5b3f8d62c3d675ee1e7bac2fa8754b30140a9e8b8cc35cb1f618c22f",
+      "size": 1261656
+    },
+    {
+      "version": "3.0.3",
+      "date": "2026-12-12",
+      "notes": "Fix server.py static file allowlist so engine-dm-core.js and engine-hexmap.js load over HTTP in the browser/WebView (plus wildcard engine-*.js match).",
+      "url": "chronicle-3.0.3.zip",
+      "sha256": "8d36532dec00058a6e7f6a8e3ed37485f1b557ad6360cf1d6ad574956724ade8",
+      "size": 1096846
+    },
+    {
+      "version": "3.0.2",
+      "date": "2026-12-12",
+      "notes": "Add universal Tier/Level-scaled sleep & food sustenance tracking (invisible in town/downtime, real strain under long pushes, fades with Tier, exempt at Tier 15 Immortality).",
+      "url": "chronicle-3.0.2.zip",
+      "sha256": "0f1618f3cdeefcb708cf9ad71657b011e6cd5c53ffe4c162b6895cb3e335deab",
+      "size": 1096813
+    },
+    {
+      "version": "3.0.1",
+      "date": "2026-12-12",
+      "notes": "Add exact deterministic Train-to-Max pillar solver with automatic daily focus redistribution (zero wasted Curve days) and Interruptible Ripple Montage support.",
+      "url": "chronicle-3.0.1.zip",
+      "sha256": "40ed7cad05d5cf05d249168201688d659990ef42e31c7f1028cf59fc00f1bfbf",
+      "size": 1089483
+    },
+    {
+      "version": "3.0.0",
+      "date": "2026-12-12",
+      "notes": "Universal Living-World DM Core (split Pass-1/Pass-2 prompts, Off-Screen Opus Ripple Chronicles with Fog-of-War interludes & interruptible montages, LOD Fable NPC promotion with 1.5% hidden-exceptional roll, lossless Vault, adaptive combat & tactical maneuvers) and 4-level LOD Hexagonal World & L3 Tactical Combat Map across all worlds.",
+      "url": "chronicle-3.0.0.zip",
+      "sha256": "0af4a2385945b152aa050de104ecf2d70231495cd22132912e145b920c5bf248",
+      "size": 1086711
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-12-11",
+      "notes": "Chronicle 2.0: Add Beneath the Dragoneye Moons (Books 1-16) full ruleset, 16-book FTS canon index, Opus System Architect, all 7 BTDEM subsystems, Dragoneye Moons System Blue-Box UI, and multi-world RULESETS adapter.",
+      "url": "chronicle-2.0.0.zip",
+      "sha256": "c42ed2fc4e9a30c2aaa45ced4438262b9013bb5ef55ab744dc14483f94b5fb01",
+      "size": 27766201
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-11",
+      "notes": "Text scaling (story prose size + interface scale), reading typography controls, High Contrast Dark and Light Parchment themes, reduced motion, and full keyboard/screen-reader accessibility sweep.",
+      "url": "chronicle-1.1.0.zip",
+      "sha256": "4bee5242a7a57883d76cf5e811846edd96a755c3a116fbd045b2e387d4045c8c",
+      "size": 641047
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-12-11",
+      "notes": "Initial desktop release",
+      "url": "chronicle-1.0.0.zip",
+      "sha256": "9bbd57e684c091a912f5be5bce3ed214be51d5c91398faaf25b7679744677dda",
+      "size": 629527
+    }
+  ]
+}
