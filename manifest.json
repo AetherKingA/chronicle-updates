@@ -1,6 +1,14 @@
 {
-  "latest": "3.1.1",
+  "latest": "3.2.0",
   "versions": [
+    {
+      "version": "3.2.0",
+      "date": "2026-12-13",
+      "notes": "Add He Who Fights with Monsters (Books 1-13) playable world, canon FTS book lookup, Essence/Confluence ruleset, and v3.1 Living-World adapter",
+      "url": "chronicle-3.2.0.zip",
+      "sha256": "59dfe5b705c37a47f7cc030dbb0411571cb635a7db51a5f7ed2e7b8230f9ded3",
+      "size": 1341176
+    },
     {
       "version": "3.1.1",
       "date": "2026-12-13",
