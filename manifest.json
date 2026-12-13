@@ -1,6 +1,14 @@
 {
-  "latest": "4.5.4",
+  "latest": "4.5.5",
   "versions": [
+    {
+      "version": "4.5.5",
+      "date": "2026-12-13",
+      "notes": "Support out-of-combat mobility/defense skill pre-buffs carrying cleanly into combat, plus live Active Buff / Speed-Up status pills on sheet and DM prompt",
+      "url": "chronicle-4.5.5.zip",
+      "sha256": "56e176caaa19192acd2eed573ec985029be8add7e32fc1ea36d6b91bd6a335e9",
+      "size": 1454127
+    },
     {
       "version": "4.5.4",
       "date": "2026-12-13",
