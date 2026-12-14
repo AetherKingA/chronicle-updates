@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.4",
+  "latest": "4.7.5",
   "versions": [
+    {
+      "version": "4.7.5",
+      "date": "2026-12-14",
+      "notes": "Run Haiku combat intent parser on opening ambush turns, sum split-clause spell counts, and raise combat roster cap to 12 foes",
+      "url": "chronicle-4.7.5.zip",
+      "sha256": "d6ad2cee52c4518c0cffb98649128c7c425da1285458911badc1358f4ceafe27",
+      "size": 1467346
+    },
     {
       "version": "4.7.4",
       "date": "2026-12-14",
