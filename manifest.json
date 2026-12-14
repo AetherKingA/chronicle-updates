@@ -1,6 +1,14 @@
 {
-  "latest": "4.10.0",
+  "latest": "4.10.1",
   "versions": [
+    {
+      "version": "4.10.1",
+      "date": "2026-12-14",
+      "notes": "Add pendingConsignment ledger to preserve porter/broker loot book value, reconcile returned stones, and enforce fair payout floor",
+      "url": "chronicle-4.10.1.zip",
+      "sha256": "3da9dfa47b873ba2db170711c7162542532c9983742e31933ad29ae4cac2d3da",
+      "size": 1488380
+    },
     {
       "version": "4.10.0",
       "date": "2026-12-14",
