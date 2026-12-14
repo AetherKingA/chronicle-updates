@@ -1,6 +1,14 @@
 {
-  "latest": "4.13.1",
+  "latest": "4.13.2",
   "versions": [
+    {
+      "version": "4.13.2",
+      "date": "2026-12-14",
+      "notes": "Prevent narrative riftRoomCleared/riftCompleted from skipping an unfought Boss Chamber",
+      "url": "chronicle-4.13.2.zip",
+      "sha256": "bb2e7343cfdbd3ebc4258529b1629e32f8ba579f6a1eb51dbd7ee0dd2fbca6a7",
+      "size": 1495541
+    },
     {
       "version": "4.13.1",
       "date": "2026-12-14",
