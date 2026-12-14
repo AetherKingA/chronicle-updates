@@ -1,6 +1,14 @@
 {
-  "latest": "4.10.1",
+  "latest": "4.10.2",
   "versions": [
+    {
+      "version": "4.10.2",
+      "date": "2026-12-14",
+      "notes": "Fix structuredIntent dropping explicit paired body/defense self-buffs and strip vault/nested preFightCheckpoint from undo snapshots to eliminate localStorage overflow",
+      "url": "chronicle-4.10.2.zip",
+      "sha256": "1099d9c3a56ec870dd9365f9f0a190757596c46cfffb02b49e324a22fa449758",
+      "size": 1488668
+    },
     {
       "version": "4.10.1",
       "date": "2026-12-14",
