@@ -1,6 +1,14 @@
 {
-  "latest": "4.8.6",
+  "latest": "4.8.7",
   "versions": [
+    {
+      "version": "4.8.7",
+      "date": "2026-12-14",
+      "notes": "Price Market Rift Slots by Rift effective Tier instead of player Tier",
+      "url": "chronicle-4.8.7.zip",
+      "sha256": "c34a6384eb993e2d0e0ba89392687ca11989f55ba1af2c95f1ae46b80cd72499",
+      "size": 1478729
+    },
     {
       "version": "4.8.6",
       "date": "2026-12-14",
