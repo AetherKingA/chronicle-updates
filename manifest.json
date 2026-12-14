@@ -1,6 +1,14 @@
 {
-  "latest": "4.8.1",
+  "latest": "4.8.2",
   "versions": [
+    {
+      "version": "4.8.2",
+      "date": "2026-12-14",
+      "notes": "Award full monster body loot (autoLootCombatVictory) on Rift Auto-Runs",
+      "url": "chronicle-4.8.2.zip",
+      "sha256": "06e4b110580e8ae583c76e80f3e9cce2dfd72a00d18062f77f2d8eca122e00df",
+      "size": 1475312
+    },
     {
       "version": "4.8.1",
       "date": "2026-12-14",
