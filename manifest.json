@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.11",
+  "latest": "4.7.12",
   "versions": [
+    {
+      "version": "4.7.12",
+      "date": "2026-12-14",
+      "notes": "Scale political favor weight relative to recipient Tier, map major/life_debt synonyms, and document off-world polityUpdate",
+      "url": "chronicle-4.7.12.zip",
+      "sha256": "52e232a2d9fe99e1db0039931f9e468015f0fc82b0d7e76c8c394f633a2219de",
+      "size": 1471834
+    },
     {
       "version": "4.7.11",
       "date": "2026-12-14",
