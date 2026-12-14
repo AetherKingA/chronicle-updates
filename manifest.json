@@ -1,6 +1,14 @@
 {
-  "latest": "4.8.2",
+  "latest": "4.8.3",
   "versions": [
+    {
+      "version": "4.8.3",
+      "date": "2026-12-14",
+      "notes": "Add limitless Mana-dump channeling for cracked attack skills and switch Cracked Mana Spear scaling to INT",
+      "url": "chronicle-4.8.3.zip",
+      "sha256": "dfff5522ffa1026ce1411c0b41511a17b49b98f392c4afbf2b5fcea4755acbce",
+      "size": 1476459
+    },
     {
       "version": "4.8.2",
       "date": "2026-12-14",
