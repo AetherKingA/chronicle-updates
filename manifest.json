@@ -1,6 +1,14 @@
 {
-  "latest": "4.13.2",
+  "latest": "4.14.0",
   "versions": [
+    {
+      "version": "4.14.0",
+      "date": "2026-12-14",
+      "notes": "Live Public Renown, Age-vs-Tier visual shock, active epithets, headline feats & street buzz mounted into hub/social DM turns (0 tokens inside Rifts)",
+      "url": "chronicle-4.14.0.zip",
+      "sha256": "5ebbb64d4751c545e43ed6dccaafea76bde82f069375f7ec6d6552b1cc2f1529",
+      "size": 1497415
+    },
     {
       "version": "4.13.2",
       "date": "2026-12-14",
