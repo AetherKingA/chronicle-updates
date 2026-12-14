@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.9",
+  "latest": "4.7.10",
   "versions": [
+    {
+      "version": "4.7.10",
+      "date": "2026-12-14",
+      "notes": "Add prior interlude POV memory and tiered Realm Hierarchy escalation ladder to Fable Ripple Chronicles",
+      "url": "chronicle-4.7.10.zip",
+      "sha256": "345e173f831749bbe3d6d38bed8feb982e5575dff0dc66bda0c72059d5483262",
+      "size": 1470613
+    },
     {
       "version": "4.7.9",
       "date": "2026-12-14",
