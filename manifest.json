@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.10",
+  "latest": "4.7.11",
   "versions": [
+    {
+      "version": "4.7.11",
+      "date": "2026-12-14",
+      "notes": "Restore pre-entry snapshot if Book & Enter turn is cancelled so orphaned activeDelve never hides board or burns Free Slot",
+      "url": "chronicle-4.7.11.zip",
+      "sha256": "02acad5a738e808df7365df9e056663a706e529b14b67c6ca5170bf675e4bf91",
+      "size": 1470752
+    },
     {
       "version": "4.7.10",
       "date": "2026-12-14",
