@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.6",
+  "latest": "4.7.7",
   "versions": [
+    {
+      "version": "4.7.7",
+      "date": "2026-12-14",
+      "notes": "Immediately display Tier-Up stat card and breakthrough cue when clicking Break Through button or reloading with a pending card",
+      "url": "chronicle-4.7.7.zip",
+      "sha256": "6e552351257342d36eb794487ae7e71c15831e8690e74b7c470d6c97ad7d4c7c",
+      "size": 1468804
+    },
     {
       "version": "4.7.6",
       "date": "2026-12-14",
