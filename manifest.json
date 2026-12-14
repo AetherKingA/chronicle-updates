@@ -1,6 +1,14 @@
 {
-  "latest": "4.9.2",
+  "latest": "4.10.0",
   "versions": [
+    {
+      "version": "4.10.0",
+      "date": "2026-12-14",
+      "notes": "Expand over-Tier Rifts to +3 Tiers with board unlock, public political standing rewards, Court Milestones, prestige-balanced Extreme Notice ripples, and fix faction standing upsert bug",
+      "url": "chronicle-4.10.0.zip",
+      "sha256": "4e05ed9393148ff5781ca6df94cb61e4fa03128e321f07692dce455682ea2983",
+      "size": 1486076
+    },
     {
       "version": "4.9.2",
       "date": "2026-12-14",
