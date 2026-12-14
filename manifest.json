@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.7",
+  "latest": "4.7.8",
   "versions": [
+    {
+      "version": "4.7.8",
+      "date": "2026-12-14",
+      "notes": "Auto-settle sold loot value when Pass-1 removes items on sell turns without currencyDelta",
+      "url": "chronicle-4.7.8.zip",
+      "sha256": "acfbf1bc8fe6338e3da0b1201bd59892b0bc6d2b5632a70c1d822ad9872710cf",
+      "size": 1469371
+    },
     {
       "version": "4.7.7",
       "date": "2026-12-14",
