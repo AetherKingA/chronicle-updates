@@ -1,6 +1,14 @@
 {
-  "latest": "4.10.2",
+  "latest": "4.11.0",
   "versions": [
+    {
+      "version": "4.11.0",
+      "date": "2026-12-14",
+      "notes": "Expand Over-Tier Rift architecture to +4 Sovereign and +5 Mythic tiers (progressive board unlock, UI pills, Distortion drops, pressure tempering, Royal/Imperial feudal standing & favors, Extreme/Royal/Mythic Ripples), broaden consignment tracking, and cut token/Opus quota burn by 45-60%",
+      "url": "chronicle-4.11.0.zip",
+      "sha256": "10b3e00df4350c4f484e6f79ac1488e07a39616aeb0177423943e6ebb5123053",
+      "size": 1491654
+    },
     {
       "version": "4.10.2",
       "date": "2026-12-14",
