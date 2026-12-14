@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.3",
+  "latest": "4.7.4",
   "versions": [
+    {
+      "version": "4.7.4",
+      "date": "2026-12-14",
+      "notes": "Tighten NPC letter filter to exclude business contacts, infer civilian role for merchants/clerks, and remove repetitive catch-up/rushed-pillars hint spam",
+      "url": "chronicle-4.7.4.zip",
+      "sha256": "97489c0dfca4e735e35178fc1477356d31ce50a8ef435aa543f6b63d699d8f4f",
+      "size": 1466353
+    },
     {
       "version": "4.7.3",
       "date": "2026-12-14",
