@@ -1,6 +1,14 @@
 {
-  "latest": "4.8.4",
+  "latest": "4.8.5",
   "versions": [
+    {
+      "version": "4.8.5",
+      "date": "2026-12-14",
+      "notes": "Add skillIdentified delta so inspecting unidentified Skill Shards or skills updates their real name, type, and description",
+      "url": "chronicle-4.8.5.zip",
+      "sha256": "11172761ab3708a6fd36f2fce91fa3569b173fc65f474e47406ebc5ac3a8125c",
+      "size": 1477836
+    },
     {
       "version": "4.8.4",
       "date": "2026-12-14",
