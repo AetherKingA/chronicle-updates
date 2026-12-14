@@ -1,6 +1,14 @@
 {
-  "latest": "4.15.0",
+  "latest": "4.15.1",
   "versions": [
+    {
+      "version": "4.15.1",
+      "date": "2026-12-14",
+      "notes": "Spatial satchel/pouch recognition with Tier-scaled bulk & weight cut, twin-rune auto-promotion to Rare, and prevent double-charging explicit negotiated currencyDelta on purchases",
+      "url": "chronicle-4.15.1.zip",
+      "sha256": "60300adfb1b0b20f3192465d4bba52c7d95ef9dc68c09db2421a05fb5f9de450",
+      "size": 1498312
+    },
     {
       "version": "4.15.0",
       "date": "2026-12-14",
