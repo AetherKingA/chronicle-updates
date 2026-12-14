@@ -1,6 +1,14 @@
 {
-  "latest": "4.8.3",
+  "latest": "4.8.4",
   "versions": [
+    {
+      "version": "4.8.4",
+      "date": "2026-12-14",
+      "notes": "Fuzzy-match Skill Shards with parenthetical/sealed tags on absorption and auto-infer utility type",
+      "url": "chronicle-4.8.4.zip",
+      "sha256": "ad1a974f3321b3728fdffb7753461070df3ba8b69111dbc6f799080e86d56822",
+      "size": 1477105
+    },
     {
       "version": "4.8.3",
       "date": "2026-12-14",
