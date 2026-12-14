@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.14",
+  "latest": "4.8.0",
   "versions": [
+    {
+      "version": "4.8.0",
+      "date": "2026-12-14",
+      "notes": "Unlock 1-click Rift Auto-Run after 1 Perfect No-Hit Clear (UI + chat trigger) and guard against stale non-Rift combats",
+      "url": "chronicle-4.8.0.zip",
+      "sha256": "a4e38ad722a5c9d6b9468d0b1676554a546a654632cfce525f760f7298264533",
+      "size": 1475007
+    },
     {
       "version": "4.7.14",
       "date": "2026-12-14",
