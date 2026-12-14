@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.8",
+  "latest": "4.7.9",
   "versions": [
+    {
+      "version": "4.7.9",
+      "date": "2026-12-14",
+      "notes": "Honor explicit pillars/focus in resolveTrainUntilMaxTargets so single-pillar training never burns days for untouched pillars",
+      "url": "chronicle-4.7.9.zip",
+      "sha256": "f5eba379037548a1e7f78e24d4d16ef2fdf4052e58d27912be6dd9e7259c8502",
+      "size": 1469788
+    },
     {
       "version": "4.7.8",
       "date": "2026-12-14",
