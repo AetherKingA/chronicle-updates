@@ -1,6 +1,14 @@
 {
-  "latest": "4.8.7",
+  "latest": "4.9.0",
   "versions": [
+    {
+      "version": "4.9.0",
+      "date": "2026-12-14",
+      "notes": "Harden off-world planet transfer pipeline (getPolityTierCap, HexMap planet switching, Rift board & NPC off-world guards) and show Chronicle Day in clock pill & calendar",
+      "url": "chronicle-4.9.0.zip",
+      "sha256": "38e9755cc20ceebd65e93313c739529a4fc35891775076abcf8268f6f137d069",
+      "size": 1480690
+    },
     {
       "version": "4.8.7",
       "date": "2026-12-14",
