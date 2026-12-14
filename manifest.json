@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.12",
+  "latest": "4.7.13",
   "versions": [
+    {
+      "version": "4.7.13",
+      "date": "2026-12-14",
+      "notes": "Add hard PoA canon rule clarifying non-Pathers have no Curve and carrying non-Pathers never flags a Pather file",
+      "url": "chronicle-4.7.13.zip",
+      "sha256": "50b89f59969a194c3f49f4638ce34cd85e67290ba3a1593a43dbacfeaafc00bf",
+      "size": 1472067
+    },
     {
       "version": "4.7.12",
       "date": "2026-12-14",
