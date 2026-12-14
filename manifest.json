@@ -1,6 +1,14 @@
 {
-  "latest": "4.9.0",
+  "latest": "4.9.1",
   "versions": [
+    {
+      "version": "4.9.1",
+      "date": "2026-12-14",
+      "notes": "Add exact-minute appointment & 'until <event/Day N>' clock solver so training/skips never overshoot into OVERDUE",
+      "url": "chronicle-4.9.1.zip",
+      "sha256": "edfa27477acf655e22cf454eaaed89d1c2b7bbbd7d764459d33233e812d67653",
+      "size": 1483252
+    },
     {
       "version": "4.9.0",
       "date": "2026-12-14",
