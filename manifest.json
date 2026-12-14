@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.2",
+  "latest": "4.7.3",
   "versions": [
+    {
+      "version": "4.7.3",
+      "date": "2026-12-14",
+      "notes": "Trigger Fable-routed world Ripples from UI Break Through button and self-heal missed Tier-3 milestone/prodigy Ripples",
+      "url": "chronicle-4.7.3.zip",
+      "sha256": "580c92c0e706e11493ec2926c22df34692f7e75486f8135cd6b3fec13fd26a60",
+      "size": 1465681
+    },
     {
       "version": "4.7.2",
       "date": "2026-12-14",
