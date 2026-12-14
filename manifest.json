@@ -1,6 +1,14 @@
 {
-  "latest": "4.13.0",
+  "latest": "4.13.1",
   "versions": [
+    {
+      "version": "4.13.1",
+      "date": "2026-12-14",
+      "notes": "Multicast castCount fallback under structuredIntent, ranged monster weapon names (Bone Bow/Arcane Bolt/Venom Spit), and pre-combat buff deduplication",
+      "url": "chronicle-4.13.1.zip",
+      "sha256": "5028d2164c59c8c97e919321b025cfb3d994a51730d909130255945f3439d5de",
+      "size": 1495328
+    },
     {
       "version": "4.13.0",
       "date": "2026-12-14",
