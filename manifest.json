@@ -1,6 +1,14 @@
 {
-  "latest": "4.7.13",
+  "latest": "4.7.14",
   "versions": [
+    {
+      "version": "4.7.14",
+      "date": "2026-12-14",
+      "notes": "Add physical character description guidance and mount unpromoted NPC appearance descriptions",
+      "url": "chronicle-4.7.14.zip",
+      "sha256": "392c6968d56e3e4bd8cc9c0bfbe8ac278faf1b9335f4e3880906a0282e59f4c0",
+      "size": 1472999
+    },
     {
       "version": "4.7.13",
       "date": "2026-12-14",
