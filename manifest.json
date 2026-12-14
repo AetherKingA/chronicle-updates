@@ -1,6 +1,14 @@
 {
-  "latest": "4.8.0",
+  "latest": "4.8.1",
   "versions": [
+    {
+      "version": "4.8.1",
+      "date": "2026-12-14",
+      "notes": "Fix Rift Enter/Auto-Run sliding-window false rollback and normalize preBadges chip text",
+      "url": "chronicle-4.8.1.zip",
+      "sha256": "9b238eb4d537ec8e44c8831856cb48bfd85096241edea4bf6737d84babbf98f2",
+      "size": 1475108
+    },
     {
       "version": "4.8.0",
       "date": "2026-12-14",
