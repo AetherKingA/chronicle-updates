@@ -1,6 +1,14 @@
 {
-  "latest": "4.9.1",
+  "latest": "4.9.2",
   "versions": [
+    {
+      "version": "4.9.2",
+      "date": "2026-12-14",
+      "notes": "Fix training.daysElapsed overriding exact appointment stops in rules.js and engine-dm-core.js",
+      "url": "chronicle-4.9.2.zip",
+      "sha256": "3887bd7c6c67c341fc40dfccc072516afe82aa14ed257401849d99bed0e4a9fd",
+      "size": 1483503
+    },
     {
       "version": "4.9.1",
       "date": "2026-12-14",
