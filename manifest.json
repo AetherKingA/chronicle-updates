@@ -1,6 +1,14 @@
 {
-  "latest": "4.12.0",
+  "latest": "4.13.0",
   "versions": [
+    {
+      "version": "4.13.0",
+      "date": "2026-12-14",
+      "notes": "Damage Levels (Bloodied/Crippled/Critical speed, hit, damage, AC & telegraph suppression), post-volley shoot-and-scoot kiting, and focus-fire priority targeting",
+      "url": "chronicle-4.13.0.zip",
+      "sha256": "5be65aa9e49cb24d48e5f09ef3e477f39eb1538428fb09ec8f230f4e26aac6e8",
+      "size": 1494886
+    },
     {
       "version": "4.12.0",
       "date": "2026-12-14",
