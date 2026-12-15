@@ -1,6 +1,14 @@
 {
-  "latest": "4.23.3",
+  "latest": "4.23.4",
   "versions": [
+    {
+      "version": "4.23.4",
+      "date": "2026-12-15",
+      "notes": "Add Drunk / Easy-Brain Mode ('I'm drunk' / 'I'm sober' chat toggle + Settings checkbox): non-subtle zero-subtext dialogue, crisp simplified prose, forgiving input, and safety warnings before risky choices",
+      "url": "chronicle-4.23.4.zip",
+      "sha256": "94d8cd9eedf4f81327c15de103ecc92557090a0f2056679386bc29eda01f150f",
+      "size": 1555829
+    },
     {
       "version": "4.23.3",
       "date": "2026-12-15",
