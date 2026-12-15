@@ -1,6 +1,14 @@
 {
-  "latest": "4.19.1",
+  "latest": "4.19.2",
   "versions": [
+    {
+      "version": "4.19.2",
+      "date": "2026-12-15",
+      "notes": "Self-healing Claude status and startup retry so Living World Ripples/Showrunner never silently stall; always queue inflection events; reset sustenance and tick Living World on multi-month skill deepening; block Fable from overwriting canon characters",
+      "url": "chronicle-4.19.2.zip",
+      "sha256": "181fb0971677eb02f97911374662aeb55be34e865208e3aa1d2cbdb6f811c1a6",
+      "size": 1521544
+    },
     {
       "version": "4.19.1",
       "date": "2026-12-15",
