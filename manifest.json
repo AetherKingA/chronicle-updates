@@ -1,6 +1,14 @@
 {
-  "latest": "4.17.1",
+  "latest": "4.17.2",
   "versions": [
+    {
+      "version": "4.17.2",
+      "date": "2026-12-15",
+      "notes": "Full off-world planet-transfer hardening: clear stale Duchy/localRuler on Core Royal jumps, Tier-scaled world labels & HexMap danger bands, planet-scoped Place Index filtering, Royal/Tournament Rift hub detection, and Current World UI label",
+      "url": "chronicle-4.17.2.zip",
+      "sha256": "1b18e4d7793e29b121bcb933f4bbf95636f79881491b1e7546cb7df6f7485f2c",
+      "size": 1517292
+    },
     {
       "version": "4.17.1",
       "date": "2026-12-15",
