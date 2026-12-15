@@ -1,6 +1,14 @@
 {
-  "latest": "4.23.1",
+  "latest": "4.23.2",
   "versions": [
+    {
+      "version": "4.23.2",
+      "date": "2026-12-15",
+      "notes": "Hotfix: fix ReferenceError (getWorldCodex -> window.POA_CODEX) on startup when loading a save with companions",
+      "url": "chronicle-4.23.2.zip",
+      "sha256": "1e5c670bf7535b33e125e7c461beea9069a8e9665f37810692c633ebf234ecb2",
+      "size": 1553616
+    },
     {
       "version": "4.23.1",
       "date": "2026-12-15",
