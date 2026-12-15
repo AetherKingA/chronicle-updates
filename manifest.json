@@ -1,6 +1,14 @@
 {
-  "latest": "4.18.1",
+  "latest": "4.19.0",
   "versions": [
+    {
+      "version": "4.19.0",
+      "date": "2026-12-15",
+      "notes": "Tier-scaled active daily hours (8h/day T0-4 up to 14h/day T8-10, 20h/day T15 Immortal, 22h/day T25+) in training/montage solvers plus high-Tier endurance DM directive stopping automatic mortal bedtimes and meal chores",
+      "url": "chronicle-4.19.0.zip",
+      "sha256": "584c0f8d5cac715d58aa7dda03c520e0aee4a8ee2481d37c19187d76436c8f58",
+      "size": 1519931
+    },
     {
       "version": "4.18.1",
       "date": "2026-12-15",
