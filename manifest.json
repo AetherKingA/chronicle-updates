@@ -1,6 +1,14 @@
 {
-  "latest": "4.19.0",
+  "latest": "4.19.1",
   "versions": [
+    {
+      "version": "4.19.1",
+      "date": "2026-12-15",
+      "notes": "Book-verified Luna and Kurt canon dossiers (Kurt siren-voice muteness and handwritten signs/fireworks; Luna floating purple hair, AI hatred, and perfectionist voice) and fix poa-adapter speechVoice field",
+      "url": "chronicle-4.19.1.zip",
+      "sha256": "6e1739032206c8a5e81277652fb509fc0d44cac5d95377a4d5333ddd32f27c46",
+      "size": 1520834
+    },
     {
       "version": "4.19.0",
       "date": "2026-12-15",
