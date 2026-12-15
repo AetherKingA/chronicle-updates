@@ -1,6 +1,14 @@
 {
-  "latest": "4.19.2",
+  "latest": "4.19.3",
   "versions": [
+    {
+      "version": "4.19.3",
+      "date": "2026-12-15",
+      "notes": "Lock Tier 15+ Immortals/Ascenders to fixed off-screen lifePath (preventing stalled/Tier-5 Concept letters from high-Tier mentors), gate player-taught hints by Tier, and exclude Immortals from automatic pen-pal tier-grind letters",
+      "url": "chronicle-4.19.3.zip",
+      "sha256": "dac62b3fc978130f134a0dc01d1bc5621bdbe1743d44fa4aa3eb8c8f7d33433b",
+      "size": 1521637
+    },
     {
       "version": "4.19.2",
       "date": "2026-12-15",
