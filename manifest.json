@@ -1,6 +1,14 @@
 {
-  "latest": "4.20.0",
+  "latest": "4.20.1",
   "versions": [
+    {
+      "version": "4.20.1",
+      "date": "2026-12-15",
+      "notes": "Full 12-book canon audit fixes across poa-characters.js: Mara and Leon officially single/antagonistic public facade and separate Royal Kingdoms; Zack and Allie true Tier 23 foreign spies; Rusty Tier 47; Prince Albert Tier 6; Aunt Helen shattered Concept and Helen's Hearth; Emmanuel 3-vote Council tally; hard secrecy guards for Liz, Matt, and Travis",
+      "url": "chronicle-4.20.1.zip",
+      "sha256": "e5bcf6116e6be8c1f9b2a5b8cae90cbd06147f616a598af3807752ea8fa70310",
+      "size": 1528887
+    },
     {
       "version": "4.20.0",
       "date": "2026-12-15",
