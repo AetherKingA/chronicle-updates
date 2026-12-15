@@ -1,6 +1,14 @@
 {
-  "latest": "4.16.0",
+  "latest": "4.17.0",
   "versions": [
+    {
+      "version": "4.17.0",
+      "date": "2026-12-15",
+      "notes": "Fix collapsed Journal Index flex layout; add PoA Crown-level high-priority Imperial escalation (Emmanuel/Carissa/Luna/Mara), Tier 35-47+ handler/mentor floor, 1-2 day urgent ripple pacing, and canon dossiers in Ripples and arriving directives",
+      "url": "chronicle-4.17.0.zip",
+      "sha256": "969910e75483115bfcaafdcd17e94a6d3cc1f527effc7d087ebc692dc563f251",
+      "size": 1514935
+    },
     {
       "version": "4.16.0",
       "date": "2026-12-15",
