@@ -1,6 +1,14 @@
 {
-  "latest": "4.23.0",
+  "latest": "4.23.1",
   "versions": [
+    {
+      "version": "4.23.1",
+      "date": "2026-12-15",
+      "notes": "Bonded beast Tier developmental stages (T1-2 Kit -> T3-4 Youth -> T5-9 Concept Adolescent -> T10-14 Full Sapience -> T15+ Shifted) and permanent formative personality quirks",
+      "url": "chronicle-4.23.1.zip",
+      "sha256": "6d37a85748803abc08c6cf47ae99e5d2132fcb93aacb58ef5e40468bd073c555",
+      "size": 1553613
+    },
     {
       "version": "4.23.0",
       "date": "2026-12-15",
