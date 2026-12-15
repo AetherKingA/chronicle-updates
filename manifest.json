@@ -1,6 +1,14 @@
 {
-  "latest": "4.19.3",
+  "latest": "4.20.0",
   "versions": [
+    {
+      "version": "4.20.0",
+      "date": "2026-12-15",
+      "notes": "Imperial Anti-Flooding Regulation and NPC Patronage Engine: enforces lower-Tier liquid donation caps, auto-routes excess into Tier-Gated Imperial Advancement Trusts, blocks Pather Shield carry handouts, simulates Tier-by-Tier escrow drawdown, cautious best-in-Tier gear/wards/carries, real Aura Concept tutoring, and displays active trusts on Character Index cards",
+      "url": "chronicle-4.20.0.zip",
+      "sha256": "6b9f976033377630e27ee56af3bcc9a0869aaa9da714b2cd50559ff37af5856a",
+      "size": 1527397
+    },
     {
       "version": "4.19.3",
       "date": "2026-12-15",
