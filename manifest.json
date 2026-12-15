@@ -1,6 +1,14 @@
 {
-  "latest": "4.17.0",
+  "latest": "4.17.1",
   "versions": [
+    {
+      "version": "4.17.1",
+      "date": "2026-12-15",
+      "notes": "Two-gear live dialogue pacing (crisp errands, unhurried Royal/mentor/relationship scenes), book-style multi-paragraph Interlude craft, 90-char POV cap, and 16-turn zero-bloat phrase anti-repetition",
+      "url": "chronicle-4.17.1.zip",
+      "sha256": "eea0e8b0e0ed99bbc609286820621f637e46c5dbb92e3b59cf6af3d223d2280b",
+      "size": 1515948
+    },
     {
       "version": "4.17.0",
       "date": "2026-12-15",
