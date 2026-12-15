@@ -1,6 +1,14 @@
 {
-  "latest": "4.17.2",
+  "latest": "4.18.0",
   "versions": [
+    {
+      "version": "4.18.0",
+      "date": "2026-12-15",
+      "notes": "Add Spirit Space skill management UI (Drop Skill for Outer/Inner, Deepen Inward Outer->Inner->Core, Use Upgrade Orb button) plus narrative upgradeOrbUsed Pass-1 support",
+      "url": "chronicle-4.18.0.zip",
+      "sha256": "08a6e7781a1e4291659de16b91c3762ba54aaf9d22727c6a42dc6722851765be",
+      "size": 1519109
+    },
     {
       "version": "4.17.2",
       "date": "2026-12-15",
