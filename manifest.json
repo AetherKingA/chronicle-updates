@@ -1,6 +1,14 @@
 {
-  "latest": "4.21.0",
+  "latest": "4.22.0",
   "versions": [
+    {
+      "version": "4.22.0",
+      "date": "2026-12-15",
+      "notes": "Dynamic canon peer progression timeline (Matt, Liz, Aster, Camilla, Fen & Baby Azure, Melinda, Light & Shadow), set Year 5.0-6.5 Minkalla opening event, hub overlap detection, and EmpireNet milestone feed",
+      "url": "chronicle-4.22.0.zip",
+      "sha256": "8d79bcbf97c899673668d38190b5e16715ca03c127e4164d3f0c9d4eeb3627b4",
+      "size": 1547610
+    },
     {
       "version": "4.21.0",
       "date": "2026-12-15",
