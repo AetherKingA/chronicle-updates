@@ -1,6 +1,14 @@
 {
-  "latest": "4.22.0",
+  "latest": "4.23.0",
   "versions": [
+    {
+      "version": "4.23.0",
+      "date": "2026-12-15",
+      "notes": "12-book Team Unbroken character bibles (Matt, Liz, Aster) with trio auto-bundling, 4-stage Earned-Trust Minkalla hook with mutual boundaries and grudge lockout, and 5-member coalition support",
+      "url": "chronicle-4.23.0.zip",
+      "sha256": "d83b3b1f0d606941a7025ad2167d523d9e10aa9dbc218683ba13267d8d8f6524",
+      "size": 1551727
+    },
     {
       "version": "4.22.0",
       "date": "2026-12-15",
