@@ -1,6 +1,14 @@
 {
-  "latest": "4.20.3",
+  "latest": "4.21.0",
   "versions": [
+    {
+      "version": "4.21.0",
+      "date": "2026-12-15",
+      "notes": "Bonded Beast Bloodline Ranks 1-3, fixed Phase Mink Overhealth Array, Two-Way Bond Resonance, shared Essence Warding, natural anti-theatrical dialogue, and Peer Circle friend seeding",
+      "url": "chronicle-4.21.0.zip",
+      "sha256": "95977925227a6cfcea436b574dfe6ff73e38af49674351d4cc189f9ce7b6890a",
+      "size": 1539705
+    },
     {
       "version": "4.20.3",
       "date": "2026-12-15",
