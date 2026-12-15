@@ -1,6 +1,14 @@
 {
-  "latest": "4.18.0",
+  "latest": "4.18.1",
   "versions": [
+    {
+      "version": "4.18.1",
+      "date": "2026-12-15",
+      "notes": "Preserve masteredTier on mastered spanning Rifts (e.g., T13-T15 cleared at T14) across Rift Board display, Book & Enter, and Auto-Run",
+      "url": "chronicle-4.18.1.zip",
+      "sha256": "b4ca6ea1949edebc742268cbdd883fc05d5378a97d0c05b769ddce70fe3be1fb",
+      "size": 1519254
+    },
     {
       "version": "4.18.0",
       "date": "2026-12-15",
