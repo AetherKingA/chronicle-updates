@@ -1,6 +1,14 @@
 {
-  "latest": "4.20.2",
+  "latest": "4.20.3",
   "versions": [
+    {
+      "version": "4.20.3",
+      "date": "2026-12-15",
+      "notes": "Include Kurt in Crown Ripple canon dossiers, stop casting Kurt as a Crown Court envoy, raise canon character dossier cap from 3 to 6, preserve already-met canon contacts in Ripple public footprint, and scope high-Tier active-day cue to PoA",
+      "url": "chronicle-4.20.3.zip",
+      "sha256": "8be6f9f342c15f99e2834e3747d3dab209d2c7b237c5c8f5b0e3d1f9f6967345",
+      "size": 1530392
+    },
     {
       "version": "4.20.2",
       "date": "2026-12-15",
