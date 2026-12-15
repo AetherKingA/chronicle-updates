@@ -1,6 +1,14 @@
 {
-  "latest": "4.20.1",
+  "latest": "4.20.2",
   "versions": [
+    {
+      "version": "4.20.2",
+      "date": "2026-12-15",
+      "notes": "Add Book 6 Minkalla canon briefing rules (7 concentric floors, lava-lamp cycle, Eight Great Powers PvP 60% death rate, randomized Challenge Floor suppression laws, Floor 4 Concept epiphany, Tier-11-exclusive rewards) and Normal Rift Privacy Law (no automatic camera drones outside Tier 10 Tournament)",
+      "url": "chronicle-4.20.2.zip",
+      "sha256": "e2cbb0cc7f22c65868687e74d6036225ec0230f9f3fb68ec0dbc282a5763bbea",
+      "size": 1529801
+    },
     {
       "version": "4.20.1",
       "date": "2026-12-15",
