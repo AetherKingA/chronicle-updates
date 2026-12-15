@@ -1,6 +1,14 @@
 {
-  "latest": "4.23.2",
+  "latest": "4.23.3",
   "versions": [
+    {
+      "version": "4.23.3",
+      "date": "2026-12-15",
+      "notes": "Mount live Realm Calendar, Advancing Canon Peers ([OVERLAP HERE]), Team Unbroken Earned-Trust Stage, and Local Peer Circle directly into main DM turn prompts",
+      "url": "chronicle-4.23.3.zip",
+      "sha256": "aad4abdbda42b2638ca11a37a44d90689baa6f3af6bcbaf82fdaaea5dccc96d1",
+      "size": 1554479
+    },
     {
       "version": "4.23.2",
       "date": "2026-12-15",
