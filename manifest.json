@@ -1,6 +1,14 @@
 {
-  "latest": "4.23.4",
+  "latest": "5.0.0",
   "versions": [
+    {
+      "version": "5.0.0",
+      "date": "2026-12-16",
+      "notes": "v5.0.0 Endgame & Realm Update: Hybrid Ascender Dukedom, Civic Endowments (retroactive Kestrel-IV trust), Duchy Decrees & Stewards, Great Power War Fronts, Royal Council & Tier 40+ Throne Challenge, Tier 50 Higher-Realm Ascension, Zoom-Out Era Skips, Domain/Intent Clashes, Adaptive Rival Counter-Builds, Emily organic maturation, supervised companion-solo combat & Rift sweeps, Minkalla active-law banner, progressive Realm & Duchy journal panel, wealth-aware shopping & living banter pacing, and full security/save/multi-world audit hardening",
+      "url": "chronicle-5.0.0.zip",
+      "sha256": "dda3a7dfdd809bea49b59b0f22efa48098b836bf421d0adb640c1cc7ba36e5b4",
+      "size": 1567771
+    },
     {
       "version": "4.23.4",
       "date": "2026-12-15",
