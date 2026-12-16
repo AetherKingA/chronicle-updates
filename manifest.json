@@ -1,6 +1,14 @@
 {
-  "latest": "5.0.0",
+  "latest": "5.1.0",
   "versions": [
+    {
+      "version": "5.1.0",
+      "date": "2026-12-16",
+      "notes": "v5.1.0 Living World, Prose & Canon Gravity Update: asymmetric prose rhythm & distinct 5-axis NPC voice contrast (anti-homogenization & dialogue exemplar recall), two-way PoA Tier gravity ('Velvet Glove Over a Nuke' Royals/Ascenders + lower-Tier badge awe & unmasked anomaly buzz), hard mechanical Full-Intent & Immortal combat/Rift-board walls, 7-Tier milestone-gated Bond & epistemic ('what they know about me') relationships, ~1-3 day direct-to-Core Skill Shard integration, auto-resuming Living Training & Bond-Raising arcs, 1-click Imperial Aspect Mask toggle, soul-scaling Growth weapons/armor, Book 5 Ch. 39 canon peer timeline sync, and multi-altitude book-style Interlude rotation",
+      "url": "chronicle-5.1.0.zip",
+      "sha256": "0ad8c91949b1f0eb72e04627cddcf5a0dba03a59a2f97f9d8987c3f6f4743528",
+      "size": 1603204
+    },
     {
       "version": "5.0.0",
       "date": "2026-12-16",
