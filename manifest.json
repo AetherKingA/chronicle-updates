@@ -1,6 +1,14 @@
 {
-  "latest": "5.1.0",
+  "latest": "5.1.1",
   "versions": [
+    {
+      "version": "5.1.1",
+      "date": "2026-12-16",
+      "notes": "v5.1.1 Timeline Rewind & Endowment Fix: dynamic Kestrel-IV Civic Trust foundedDay clamping on timeline rewinds, clamp worldRipples.lastShowrunnerDay and rumorFeed.lastRumorMillDay to current Chronicle Day on load",
+      "url": "chronicle-5.1.1.zip",
+      "sha256": "21ffd95aeec5d161525bacfacc5501c8a5031b47feeecdf7b8a418b76ffd5672",
+      "size": 1603487
+    },
     {
       "version": "5.1.0",
       "date": "2026-12-16",
