@@ -1,6 +1,14 @@
 {
-  "latest": "5.1.1",
+  "latest": "5.2.0",
   "versions": [
+    {
+      "version": "5.2.0",
+      "date": "2026-12-17",
+      "notes": "Next-Era Gameplay & Mastery Overhaul (v5.2.0): uncapped styles/studies & skill familiarity, signature weave combos, Sovereign Intent Resonance, Team Unbroken & 6 Squad Link Plays, L3 Hex ZoC/zones, Emily T3/T5/T10 evolution choices, 6-stage Minkalla & 21 floor laws, Heirloom Life-Wards & Aspect Mask stakes",
+      "url": "chronicle-5.2.0.zip",
+      "sha256": "6af8653eb642d78e0f6548e155bacb21cf39266adbd0e98f01394705b1466190",
+      "size": 1666797
+    },
     {
       "version": "5.1.1",
       "date": "2026-12-16",
