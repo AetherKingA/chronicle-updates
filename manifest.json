@@ -1,6 +1,14 @@
 {
-  "latest": "5.2.3",
+  "latest": "5.2.4",
   "versions": [
+    {
+      "version": "5.2.4",
+      "date": "2026-12-17",
+      "notes": "v5.2.4 Save Sync Fix: Resolve baseUpdatedAt inside serialized save queue, coalesce back-to-back auto-saves, and exempt same-window writerId from false multi-tab 409 alerts",
+      "url": "chronicle-5.2.4.zip",
+      "sha256": "ee5ce23ac696d2082777d58b8b597bb3b4c9a99e368fa8ee8dfa04d860f7cd81",
+      "size": 1675953
+    },
     {
       "version": "5.2.3",
       "date": "2026-12-17",
