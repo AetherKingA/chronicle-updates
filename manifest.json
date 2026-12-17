@@ -1,6 +1,14 @@
 {
-  "latest": "5.4.2",
+  "latest": "5.4.3",
   "versions": [
+    {
+      "version": "5.4.3",
+      "date": "2026-12-17",
+      "notes": "v5.4.3: Enforce no-mana / dry-blade spar rules across enemy AI, companion AI, player casts, and DM combat prompts",
+      "url": "chronicle-5.4.3.zip",
+      "sha256": "bc33e52280f9b571aa39c82c3ad6d816a524a9c6e1c5e5b2599183b544b970d5",
+      "size": 1697084
+    },
     {
       "version": "5.4.2",
       "date": "2026-12-17",
