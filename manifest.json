@@ -1,6 +1,14 @@
 {
-  "latest": "5.2.1",
+  "latest": "5.2.2",
   "versions": [
+    {
+      "version": "5.2.2",
+      "date": "2026-12-17",
+      "notes": "v5.2.2 Anti-Roll-Call & Spotlight Budget: 1-2 speaker ensemble spotlight cap, roll-call & corner-doodle repetition watchdog, companion/peer-shock cooldowns",
+      "url": "chronicle-5.2.2.zip",
+      "sha256": "6ec63e53b743dfcdb3596ea0b695e151b972eee7b447934e25a2d31ff47df2a4",
+      "size": 1672559
+    },
     {
       "version": "5.2.1",
       "date": "2026-12-17",
