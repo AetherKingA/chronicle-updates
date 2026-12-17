@@ -1,6 +1,14 @@
 {
-  "latest": "5.4.3",
+  "latest": "5.4.4",
   "versions": [
+    {
+      "version": "5.4.4",
+      "date": "2026-12-17",
+      "notes": "v5.4.4: Fix Two-Core stat mods and double-gap penalty on combat maneuvers, directional telegraph dodging, weapon-form stat scaling, and canon sword loadout for Kurt",
+      "url": "chronicle-5.4.4.zip",
+      "sha256": "9efe91befef4ac3000327bbd53b2f4c9c2c22d0d6d3f426c2547867919d49276",
+      "size": 1697624
+    },
     {
       "version": "5.4.3",
       "date": "2026-12-17",
