@@ -1,6 +1,14 @@
 {
-  "latest": "5.6.0",
+  "latest": "5.7.0",
   "versions": [
+    {
+      "version": "5.7.0",
+      "date": "2026-12-18",
+      "notes": "v5.7.0: Personal Quarters & Vault Stash system (0-lb off-person storage, 1-click opsec ID sweep, mid-delve lockouts, and narrative stash/retrieve)",
+      "url": "chronicle-5.7.0.zip",
+      "sha256": "7858b275cf2fe23948efc23bce5e0fdb3fbcec8436a507d55b7bc498850d66be",
+      "size": 1715915
+    },
     {
       "version": "5.6.0",
       "date": "2026-12-18",
