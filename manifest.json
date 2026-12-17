@@ -1,6 +1,14 @@
 {
-  "latest": "5.4.1",
+  "latest": "5.4.2",
   "versions": [
+    {
+      "version": "5.4.2",
+      "date": "2026-12-17",
+      "notes": "v5.4.2: Add canon Luna & Kurt mentors on co-management acceptance, cap mentor x sparring-up style stacking at 2.75x, and self-heal stray weapon-named forms",
+      "url": "chronicle-5.4.2.zip",
+      "sha256": "7bb5a04862f75cd753a23c4f51b50f162a9d1dcf816c1e70b337a8ecce9d7d90",
+      "size": 1695103
+    },
     {
       "version": "5.4.1",
       "date": "2026-12-17",
