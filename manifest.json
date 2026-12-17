@@ -1,6 +1,14 @@
 {
-  "latest": "5.5.0",
+  "latest": "5.6.0",
   "versions": [
+    {
+      "version": "5.6.0",
+      "date": "2026-12-18",
+      "notes": "v5.6.0: Active Pre-Minkalla Immortal-Lockout Campaign Architect, 3-Act Off-World Campaign Saga, full-reward 6m/1y/Minkalla skips, and multi-skill familiarity",
+      "url": "chronicle-5.6.0.zip",
+      "sha256": "ccef315013da10a31d10d28d0105dabf996af9d648d50ebfb3b63e2ac7a13982",
+      "size": 1712475
+    },
     {
       "version": "5.5.0",
       "date": "2026-12-17",
