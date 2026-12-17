@@ -1,6 +1,14 @@
 {
-  "latest": "5.3.3",
+  "latest": "5.3.4",
   "versions": [
+    {
+      "version": "5.3.4",
+      "date": "2026-12-17",
+      "notes": "v5.3.4: Speed up Neon High turns via warm standby agy.exe pool, 0ms deterministic combat-intent bypass, single-pass pre-resolved combat prose, and deduplicated prompts",
+      "url": "chronicle-5.3.4.zip",
+      "sha256": "ce1c842e9a1f9182713743225250be34902c4fa51f062b7d473fa6366c50b7f9",
+      "size": 1688393
+    },
     {
       "version": "5.3.3",
       "date": "2026-12-17",
