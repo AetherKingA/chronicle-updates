@@ -1,6 +1,14 @@
 {
-  "latest": "5.3.1",
+  "latest": "5.3.2",
   "versions": [
+    {
+      "version": "5.3.2",
+      "date": "2026-12-17",
+      "notes": "v5.3.2: Fix quality:'growth' soul-scaling gear flags, fold weapon-named martial styles (Heartwire) into Swordsmanship, fix day-only quest overdue check, raise beast quirk cap, and fix equip badge styling",
+      "url": "chronicle-5.3.2.zip",
+      "sha256": "f3f0192acb50f35ad0398d93a0826653c0f877489eace0994cd91c90a4b249a6",
+      "size": 1684870
+    },
     {
       "version": "5.3.1",
       "date": "2026-12-17",
