@@ -1,6 +1,14 @@
 {
-  "latest": "5.4.7",
+  "latest": "5.4.8",
   "versions": [
+    {
+      "version": "5.4.8",
+      "date": "2026-12-17",
+      "notes": "v5.4.8: Hotfix center story prose width and restore crisp single-row topbar and global flex rows",
+      "url": "chronicle-5.4.8.zip",
+      "sha256": "3a7c29801fb9ba3f034cc86e8ce82aa98efb956726f1fa2f9da35d2703be2390",
+      "size": 1703615
+    },
     {
       "version": "5.4.7",
       "date": "2026-12-17",
