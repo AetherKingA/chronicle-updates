@@ -1,6 +1,14 @@
 {
-  "latest": "5.2.0",
+  "latest": "5.2.1",
   "versions": [
+    {
+      "version": "5.2.1",
+      "date": "2026-12-17",
+      "notes": "v5.2.1 Prose & Continuity Fix: Storyteller-first 1-pass social prompt routing, prose-era transcript anchor fencing, live cadence self-correction watchdog, same-Tier Peer Velocity Shock, fluent Tier 10+ sapient beast telepathic speech, and Emperor secrecy leak cleanup",
+      "url": "chronicle-5.2.1.zip",
+      "sha256": "5b5cbd96c50565825266ac6685461ee472d17f3e424fb428faa92e0a4c9e8b07",
+      "size": 1670115
+    },
     {
       "version": "5.2.0",
       "date": "2026-12-17",
