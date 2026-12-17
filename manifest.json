@@ -1,6 +1,14 @@
 {
-  "latest": "5.2.2",
+  "latest": "5.2.3",
   "versions": [
+    {
+      "version": "5.2.3",
+      "date": "2026-12-17",
+      "notes": "v5.2.3 Anti-AI Voice Drift & Mask Opsec: Quill/Shadow mask compartmentalization, anti-Socratic interview/prop-dangling guard, workshop-simile & 2-turn coordinate-join detector, warded-room ambience filter, and 'goes dead quiet' audit fix",
+      "url": "chronicle-5.2.3.zip",
+      "sha256": "9e1e5578fddc5e1e375a36f67df10f89a147cd5d6a43badedd9d14b86a34a79b",
+      "size": 1675551
+    },
     {
       "version": "5.2.2",
       "date": "2026-12-17",
