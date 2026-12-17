@@ -1,6 +1,14 @@
 {
-  "latest": "5.4.4",
+  "latest": "5.4.5",
   "versions": [
+    {
+      "version": "5.4.5",
+      "date": "2026-12-17",
+      "notes": "v5.4.5: Add multi-craft Path Studies, beast-raising Referee schema, Tier 3/5 milestone card prose guard, companion journal Tier sync, and retroactive Day 397 montage credit",
+      "url": "chronicle-5.4.5.zip",
+      "sha256": "626f5a4cc8131068403b65596390e19f339bb521a0edbb27f26aa1648dcf8ca1",
+      "size": 1700744
+    },
     {
       "version": "5.4.4",
       "date": "2026-12-17",
