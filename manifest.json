@@ -1,6 +1,14 @@
 {
-  "latest": "5.4.8",
+  "latest": "5.5.0",
   "versions": [
+    {
+      "version": "5.5.0",
+      "date": "2026-12-17",
+      "notes": "v5.5.0: Active Tier 5-14 Concept Aura Clashes in combat & no-Mana spars, plus engine-enforced Unarmed & Solo Spar rules",
+      "url": "chronicle-5.5.0.zip",
+      "sha256": "026c989120336239081f7a6fd525e0900673c0535f7c080c44a0bb10e2308f3b",
+      "size": 1708432
+    },
     {
       "version": "5.4.8",
       "date": "2026-12-17",
