@@ -1,6 +1,14 @@
 {
-  "latest": "5.4.0",
+  "latest": "5.4.1",
   "versions": [
+    {
+      "version": "5.4.1",
+      "date": "2026-12-17",
+      "notes": "v5.4.1: Keep <60m walks and lodge meals single-pass on Neon High, filter off-world minor clerks, auto-prune stuck ghost presentNpcs, and alias npcMemories/activeArc/chronicleNotes",
+      "url": "chronicle-5.4.1.zip",
+      "sha256": "cf5cf1f7dc1e9aef40a4d80252930c31b909e6b71e08c245d2cea17dd77ec0ab",
+      "size": 1693668
+    },
     {
       "version": "5.4.0",
       "date": "2026-12-17",
