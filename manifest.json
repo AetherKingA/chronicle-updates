@@ -1,6 +1,14 @@
 {
-  "latest": "5.3.2",
+  "latest": "5.3.3",
   "versions": [
+    {
+      "version": "5.3.3",
+      "date": "2026-12-17",
+      "notes": "v5.3.3: Fix Default Cast Overcharged hijacking 0-Mana physical strikes into Raw Mana Pulse, prevent SAY dialogue from firing opening attacks on spar start, and revert accidental spar KO",
+      "url": "chronicle-5.3.3.zip",
+      "sha256": "021b5e234a2a198afc7f547d80f4538d7ebcb12b898c75f2eaeb4b4394e63451",
+      "size": 1685466
+    },
     {
       "version": "5.3.2",
       "date": "2026-12-17",
