@@ -1,6 +1,14 @@
 {
-  "latest": "5.4.6",
+  "latest": "5.4.7",
   "versions": [
+    {
+      "version": "5.4.7",
+      "date": "2026-12-17",
+      "notes": "v5.4.7: Unfreeze Tier-3 Growth Mastery at 100% pillars/Rifts/shards, fix 1680p margin overlap, Hex Map L1-L3 label pills, and full sidebar UI polish",
+      "url": "chronicle-5.4.7.zip",
+      "sha256": "9c6a3c93cc3701dd7df3b12681ea6c094545249b20510ce9bc0a0cbcd55799cc",
+      "size": 1703752
+    },
     {
       "version": "5.4.6",
       "date": "2026-12-17",
