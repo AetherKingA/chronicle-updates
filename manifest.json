@@ -1,6 +1,14 @@
 {
-  "latest": "5.3.4",
+  "latest": "5.4.0",
   "versions": [
+    {
+      "version": "5.4.0",
+      "date": "2026-12-17",
+      "notes": "v5.4.0: Add High-Tier Turf Spiritual-Sense Overwatch (opsec-aware private sense whispers/ear-cuff pings on Royal & Ascender turf) and normalize presentCharacters/immediateSituation state aliases",
+      "url": "chronicle-5.4.0.zip",
+      "sha256": "8a1795d7345e0e0f69c9ed4687a12e2f59226685364c95dccba970b067c06d99",
+      "size": 1692084
+    },
     {
       "version": "5.3.4",
       "date": "2026-12-17",
