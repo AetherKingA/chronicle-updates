@@ -1,6 +1,14 @@
 {
-  "latest": "5.9.0",
+  "latest": "5.9.1",
   "versions": [
+    {
+      "version": "5.9.1",
+      "date": "2026-12-18",
+      "notes": "v5.9.1: Fix boot save timestamp parsing (ISO + numeric) and prefer full disk save over stripped localStorage on equal timestamps",
+      "url": "chronicle-5.9.1.zip",
+      "sha256": "db4043578a693fcc404dda3191b8a7dcf8e4742cc14326d300e7c91965119bf1",
+      "size": 1781576
+    },
     {
       "version": "5.9.0",
       "date": "2026-12-18",
