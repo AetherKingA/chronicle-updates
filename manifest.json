@@ -1,6 +1,14 @@
 {
-  "latest": "5.9.1",
+  "latest": "5.9.2",
   "versions": [
+    {
+      "version": "5.9.2",
+      "date": "2026-12-18",
+      "notes": "v5.9.2: Fix false Mask Identity Compromised ticks from dead witnesses, private Royal training yards, and high-Tier Aspect Masks",
+      "url": "chronicle-5.9.2.zip",
+      "sha256": "d8f365dddd720005f6502ecdf24f6c35381add23f4edfb4d4faae603f81920e1",
+      "size": 1783755
+    },
     {
       "version": "5.9.1",
       "date": "2026-12-18",
