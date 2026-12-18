@@ -1,6 +1,14 @@
 {
-  "latest": "5.7.0",
+  "latest": "5.8.0",
   "versions": [
+    {
+      "version": "5.8.0",
+      "date": "2026-12-18",
+      "notes": "v5.8.0: Flagship Artifice, Forge & Crafting Overhaul (#forgeModal 5-tab workbench, modular blueprints, expanded player & companion gear slots, spell-inscribed gear, sub-aspect mana library, 0-action Prime Talisman Arrays & L3 hex zones/constructs, multi-stage alchemy & spiritual cooking, Growth Soul-Forge & Heartwire/Bulwark restoration, 689/689 Rift reagent coverage, salvage, workshops & masked patents)",
+      "url": "chronicle-5.8.0.zip",
+      "sha256": "572eddffa8d9344e4c4788aee39b90b0bfdbfcf4ee176eb8e6e73849dd6619b6",
+      "size": 1767209
+    },
     {
       "version": "5.7.0",
       "date": "2026-12-18",
