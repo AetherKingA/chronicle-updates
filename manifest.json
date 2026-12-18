@@ -1,6 +1,14 @@
 {
-  "latest": "5.9.3",
+  "latest": "5.10.0",
   "versions": [
+    {
+      "version": "5.10.0",
+      "date": "2026-12-18",
+      "notes": "v5.10.0: Full 3-Tier Gemini Infrastructure (Carbon-High Worldbuilding + Neon-High Storyteller + Helium-High Referee/Parsers), /api/agy/advise, Direct Gemini API Mode & Squadmate OpSec Fix",
+      "url": "chronicle-5.10.0.zip",
+      "sha256": "97a200779aa1c5fe0402fdbd2f0117c26a5609a33ce458850cee37378ad87119",
+      "size": 1810540
+    },
     {
       "version": "5.9.3",
       "date": "2026-12-18",
