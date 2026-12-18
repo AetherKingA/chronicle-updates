@@ -1,6 +1,14 @@
 {
-  "latest": "5.8.0",
+  "latest": "5.9.0",
   "versions": [
+    {
+      "version": "5.9.0",
+      "date": "2026-12-18",
+      "notes": "v5.9.0: Crown-Sealed OpSec & Epistemic Fence, Private Transfer Scoping, Mask Persona Sync, Rank-3 Mythic Beast Combat Laws, Luna De-Flanderization & Dialogue Watchdog",
+      "url": "chronicle-5.9.0.zip",
+      "sha256": "9ab73519ec5884d2fd5bb12c0f9e44e19e18a8a813b76895f6a9075bb4d0c4c9",
+      "size": 1781457
+    },
     {
       "version": "5.8.0",
       "date": "2026-12-18",
