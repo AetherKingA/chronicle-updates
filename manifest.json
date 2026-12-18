@@ -1,6 +1,14 @@
 {
-  "latest": "5.10.0",
+  "latest": "5.10.1",
   "versions": [
+    {
+      "version": "5.10.1",
+      "date": "2026-12-18",
+      "notes": "v5.10.1: Canon-Schedule & Minkalla Tier-11 Essence-Ward Cap for Squadmates, Firewall Self-Heal & Save Migration",
+      "url": "chronicle-5.10.1.zip",
+      "sha256": "36cde37c6d2ca142d5269712acbb19b0db9306a04f32cb23c12e2132729b6129",
+      "size": 1812991
+    },
     {
       "version": "5.10.0",
       "date": "2026-12-18",
