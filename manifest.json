@@ -1,6 +1,14 @@
 {
-  "latest": "5.10.2",
+  "latest": "5.10.3",
   "versions": [
+    {
+      "version": "5.10.3",
+      "date": "2026-12-19",
+      "notes": "v5.10.3: Restore Gemini 4 Carbon-High Story Jobs (No Mid-Thought Kill), Truthful Fallback Notices, Gift Consignment Guard & Crown-Sealed Rift Stamp Fix",
+      "url": "chronicle-5.10.3.zip",
+      "sha256": "d554b822adfe0ae0eec76e14cf7e4b5bd81be59407dafe8c2cb9ed376ccbd095",
+      "size": 1819754
+    },
     {
       "version": "5.10.2",
       "date": "2026-12-18",
