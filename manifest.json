@@ -1,6 +1,14 @@
 {
-  "latest": "5.9.2",
+  "latest": "5.9.3",
   "versions": [
+    {
+      "version": "5.9.3",
+      "date": "2026-12-18",
+      "notes": "v5.9.3: In-Engine Runtime OpSec/State Firewall, Minkalla 21-Floor Law Parity, Persistent Head-to-Head Spar Ledger, Forge/Rune Fixes & Prompt Deduplication",
+      "url": "chronicle-5.9.3.zip",
+      "sha256": "359be2882d5a8116fe04bafe67972d16ac92011e345ef20dfafcc1b65a12f684",
+      "size": 1803871
+    },
     {
       "version": "5.9.2",
       "date": "2026-12-18",
