@@ -1,6 +1,14 @@
 {
-  "latest": "5.10.1",
+  "latest": "5.10.2",
   "versions": [
+    {
+      "version": "5.10.2",
+      "date": "2026-12-18",
+      "notes": "v5.10.2: % Crit/Graze Scaling (Zero Auto-Hit), Fast Advisor Watchdog/Cooldown, Mid-Delve Clock Guard, Out-of-Combat Ally Heal & Anti-GPS Prose Overhaul",
+      "url": "chronicle-5.10.2.zip",
+      "sha256": "fe1c580444c349a20838dc6b8ab77c3ca4045206147adfbe9dc1c476e09fca36",
+      "size": 1817685
+    },
     {
       "version": "5.10.1",
       "date": "2026-12-18",
