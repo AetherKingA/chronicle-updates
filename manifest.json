@@ -1,6 +1,14 @@
 {
-  "latest": "5.15.0",
+  "latest": "5.15.1",
   "versions": [
+    {
+      "version": "5.15.1",
+      "date": "2026-12-19",
+      "notes": "v5.15.1: Boss telegraph cooldown & lone-elite fix, dodge+press parser, canon Matt spar kit, and cuff auto-clamp sync",
+      "url": "chronicle-5.15.1.zip",
+      "sha256": "b36c76e74860512851a2592fd6076913f7ac72b1ed6fae09f62b149a4924edfa",
+      "size": 1851006
+    },
     {
       "version": "5.15.0",
       "date": "2026-12-19",
