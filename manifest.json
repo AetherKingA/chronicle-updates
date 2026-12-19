@@ -1,6 +1,14 @@
 {
-  "latest": "5.10.3",
+  "latest": "5.11.0",
   "versions": [
+    {
+      "version": "5.11.0",
+      "date": "2026-12-19",
+      "notes": "v5.11.0: 3-Tier Auto Scene-Adaptive Prose Routing (Helium-Medium Action & Travel / Neon-Medium Social / Neon-High Court & Milestones) + Manual Helium/Neon Selector",
+      "url": "chronicle-5.11.0.zip",
+      "sha256": "cd6c78fa8964009ff75a3d967c9a83d21699b61cc3b0fd4979a61b77b35a373e",
+      "size": 1822622
+    },
     {
       "version": "5.10.3",
       "date": "2026-12-19",
