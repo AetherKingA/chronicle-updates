@@ -1,6 +1,14 @@
 {
-  "latest": "5.14.0",
+  "latest": "5.15.0",
   "versions": [
+    {
+      "version": "5.15.0",
+      "date": "2026-12-19",
+      "notes": "v5.15.0: Cultivation Restriction Bands 3-Notch Framework, Shackled Delve Trials & 1-Click Cuff Dial",
+      "url": "chronicle-5.15.0.zip",
+      "sha256": "02b224b1eed16ec284a5503826c8289050b3aa4355d0af1aa56d254847d578df",
+      "size": 1848617
+    },
     {
       "version": "5.14.0",
       "date": "2026-12-19",
