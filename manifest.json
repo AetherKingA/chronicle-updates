@@ -1,6 +1,14 @@
 {
-  "latest": "5.16.3",
+  "latest": "5.17.0",
   "versions": [
+    {
+      "version": "5.17.0",
+      "date": "2026-12-20",
+      "notes": "Scale Emily and canon prodigy companions onto PoA Tier 3+ foundation/drill curves and enforce Monster-Outlier combat prose calibration",
+      "url": "chronicle-5.17.0.zip",
+      "sha256": "18f92c3e1f9d023e35fc5dd2825f6732ddb4304aebd9dd320d1abc394affa927",
+      "size": 1878607
+    },
     {
       "version": "5.16.3",
       "date": "2026-12-19",
