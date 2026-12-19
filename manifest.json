@@ -1,6 +1,14 @@
 {
-  "latest": "5.16.1",
+  "latest": "5.16.2",
   "versions": [
+    {
+      "version": "5.16.2",
+      "date": "2026-12-19",
+      "notes": "v5.16.2: Fix cloudflared Quick Tunnel URL regex (exclude api.trycloudflare.com), Edge-200 readiness check, dead-process liveness & auto-retry",
+      "url": "chronicle-5.16.2.zip",
+      "sha256": "e249733f2123918751f7739d6ff8fe6f8b06dff00751d0916639f6f776e83eb5",
+      "size": 1873196
+    },
     {
       "version": "5.16.1",
       "date": "2026-12-19",
