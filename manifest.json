@@ -1,6 +1,14 @@
 {
-  "latest": "5.13.0",
+  "latest": "5.14.0",
   "versions": [
+    {
+      "version": "5.14.0",
+      "date": "2026-12-19",
+      "notes": "v5.14.0: Smart 3-Tier Neon-High Story Routing, 50-Enemy Horde Battles, Tier-Scaled Parallel Weaves & Team Unbroken Bond Sync",
+      "url": "chronicle-5.14.0.zip",
+      "sha256": "b7ca780f59263fdd80a0fe9c66eb7221d86445fb3ff325960669ebe29b596cf8",
+      "size": 1841623
+    },
     {
       "version": "5.13.0",
       "date": "2026-12-19",
