@@ -1,6 +1,14 @@
 {
-  "latest": "5.16.2",
+  "latest": "5.16.3",
   "versions": [
+    {
+      "version": "5.16.3",
+      "date": "2026-12-19",
+      "notes": "v5.16.3: Fix training-plan 0m appointment freeze & drill exploit, Known-NPC recognition, 180d Minkalla pacing, masked-kill OpSec fence & tunnel advisor keepalive",
+      "url": "chronicle-5.16.3.zip",
+      "sha256": "147432869cc0ec90fcca476ca09ebafde28ed289d010ab2f561ba48f837469d5",
+      "size": 1875504
+    },
     {
       "version": "5.16.2",
       "date": "2026-12-19",
