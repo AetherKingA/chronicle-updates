@@ -1,6 +1,14 @@
 {
-  "latest": "5.16.0",
+  "latest": "5.16.1",
   "versions": [
+    {
+      "version": "5.16.1",
+      "date": "2026-12-19",
+      "notes": "v5.16.1: Built-in Outbound Cloudflare HTTPS Tunnel for Phone Play & HTTPS-Ready ChronicleMobile.apk",
+      "url": "chronicle-5.16.1.zip",
+      "sha256": "ef22dd70c806b5f67ffdae7d13385daec14ff46930164dc2a3c369f6f4457aa3",
+      "size": 1871171
+    },
     {
       "version": "5.16.0",
       "date": "2026-12-19",
