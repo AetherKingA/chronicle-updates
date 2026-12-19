@@ -1,6 +1,14 @@
 {
-  "latest": "5.11.0",
+  "latest": "5.11.1",
   "versions": [
+    {
+      "version": "5.11.1",
+      "date": "2026-12-19",
+      "notes": "v5.11.1: Raise Carbon & Worldbuilding Advisor Timeout to 300s",
+      "url": "chronicle-5.11.1.zip",
+      "sha256": "55bc71ecfd7ab24c4e00213246d6e13cc95c5fad4cfd3a813fc0b6205a34f085",
+      "size": 1822641
+    },
     {
       "version": "5.11.0",
       "date": "2026-12-19",
