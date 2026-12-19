@@ -1,6 +1,14 @@
 {
-  "latest": "5.12.1",
+  "latest": "5.13.0",
   "versions": [
+    {
+      "version": "5.13.0",
+      "date": "2026-12-19",
+      "notes": "v5.13.0: ~3x Slower Canon Progression Curve for Martial Styles, Path Studies & Cultivation Pillars",
+      "url": "chronicle-5.13.0.zip",
+      "sha256": "916b9e8e9e715b29c4767ba408b4cefa7af3bf2f65c3bc73acc0949788c8d21e",
+      "size": 1832366
+    },
     {
       "version": "5.12.1",
       "date": "2026-12-19",
