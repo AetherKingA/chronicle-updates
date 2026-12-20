@@ -1,6 +1,14 @@
 {
-  "latest": "5.17.4",
+  "latest": "5.18.0",
   "versions": [
+    {
+      "version": "5.18.0",
+      "date": "2026-12-20",
+      "notes": "v5.18.0: Canon & reaction audit overhaul — protect canon/Immortal fates, disambiguate Aunt Helen, fix bond/epistemic sync, harden Rumor Mill & archival timestamps, and retcon live save",
+      "url": "chronicle-5.18.0.zip",
+      "sha256": "c62570e126db4a7460a1fc359c8decd829bfe364e4dee29919cf161ddba5fc23",
+      "size": 1899541
+    },
     {
       "version": "5.17.4",
       "date": "2026-12-20",
