@@ -1,6 +1,14 @@
 {
-  "latest": "7.0.0",
+  "latest": "7.0.1",
   "versions": [
+    {
+      "version": "7.0.1",
+      "date": "2026-12-20",
+      "notes": "v7.0.1: Fix montage/skip interruption spam (60d repeat cooldown on >=7d chapters + explicit Skip-to-Minkalla override), fix duplicate sparring allies on Hex Board & combat, and de-tune private messages / npc_news cadence",
+      "url": "chronicle-7.0.1.zip",
+      "sha256": "b7b999b29b9135e956e98b9faf5046ba4a26db3eb9bd74d43248aded18180b2a",
+      "size": 1985706
+    },
     {
       "version": "7.0.0",
       "date": "2026-12-20",
