@@ -1,6 +1,14 @@
 {
-  "latest": "5.17.0",
+  "latest": "5.17.1",
   "versions": [
+    {
+      "version": "5.17.1",
+      "date": "2026-12-20",
+      "notes": "Realm-first (+5+) singularity calibration for higher-Tier NPCs, Minkalla Rule-Law threat framing, high-mastery Kurt/Luna overrides, and surgical save retcon",
+      "url": "chronicle-5.17.1.zip",
+      "sha256": "5c52fb6bdc38bcc90d84b2a7f4e33278bce34241478b7f5ccaaadc7c03978649",
+      "size": 1883086
+    },
     {
       "version": "5.17.0",
       "date": "2026-12-20",
