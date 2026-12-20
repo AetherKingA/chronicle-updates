@@ -1,10 +1,18 @@
 {
-  "latest": "6.0.0",
+  "latest": "6.1.0",
   "versions": [
+    {
+      "version": "6.1.0",
+      "date": "2026-12-20",
+      "notes": "v6.1.0: Book-6 Genesis Cultivation & Minkalla GE synergy, Concept aspect & live-save migration, Bonded Beast evolution preservation, 21-theme Minkalla talent parity, Restriction Band Notch 2-3 clamps, T3 synergy/aspect fixes, parallel weave/swarm/hex/craft hooks, and flagship Paradox/Power Talent overhaul",
+      "url": "chronicle-6.1.0.zip",
+      "sha256": "82b69b1cb395c098f6280c2ee88c11c9f6121467df3e9c9d92e2d25eb0620baf",
+      "size": 1936279
+    },
     {
       "version": "6.0.0",
       "date": "2026-12-20",
-      "notes": "v6.0.0: Book-6 Minkalla Planetary Crucible Overhaul \u2014 open multi-day floors, Genesis Energy & Tier-11 Floor-7 Flexible Innate Skill Slot, 2-tier Standard vs. Apex Hidden trials, Book-6 Challenge Rooms, Live Crucible Dashboard with narrated story-turn chips, 100% floor-law parity, pre-Minkalla timeline/appointment fixes, and post-Minkalla squad uncap",
+      "notes": "v6.0.0: Book-6 Minkalla Planetary Crucible Overhaul — open multi-day floors, Genesis Energy & Tier-11 Floor-7 Flexible Innate Skill Slot, 2-tier Standard vs. Apex Hidden trials, Book-6 Challenge Rooms, Live Crucible Dashboard with narrated story-turn chips, 100% floor-law parity, pre-Minkalla timeline/appointment fixes, and post-Minkalla squad uncap",
       "url": "chronicle-6.0.0.zip",
       "sha256": "2f4f4e5370570fa4f4d72a1eea2c208d503d5d32eeb2b3f1288267b8d4fb730c",
       "size": 1916028
@@ -12,7 +20,7 @@
     {
       "version": "5.18.0",
       "date": "2026-12-20",
-      "notes": "v5.18.0: Canon & reaction audit overhaul \u2014 protect canon/Immortal fates, disambiguate Aunt Helen, fix bond/epistemic sync, harden Rumor Mill & archival timestamps, and retcon live save",
+      "notes": "v5.18.0: Canon & reaction audit overhaul — protect canon/Immortal fates, disambiguate Aunt Helen, fix bond/epistemic sync, harden Rumor Mill & archival timestamps, and retcon live save",
       "url": "chronicle-5.18.0.zip",
       "sha256": "c62570e126db4a7460a1fc359c8decd829bfe364e4dee29919cf161ddba5fc23",
       "size": 1899541
