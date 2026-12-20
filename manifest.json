@@ -1,6 +1,14 @@
 {
-  "latest": "5.17.3",
+  "latest": "5.17.4",
   "versions": [
+    {
+      "version": "5.17.4",
+      "date": "2026-12-20",
+      "notes": "v5.17.4: Anchor 1v2 shackled Future-Ascender benchmark, tag Restriction Bands in sparRecord, and calibrate Ascender feat reactions",
+      "url": "chronicle-5.17.4.zip",
+      "sha256": "13951a71784b346a50bdce066641b16184a9e4e685d45385f54904bae254a83b",
+      "size": 1889984
+    },
     {
       "version": "5.17.3",
       "date": "2026-12-20",
