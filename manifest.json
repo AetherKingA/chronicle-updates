@@ -1,6 +1,14 @@
 {
-  "latest": "5.17.2",
+  "latest": "5.17.3",
   "versions": [
+    {
+      "version": "5.17.3",
+      "date": "2026-12-20",
+      "notes": "v5.17.3: Move Pinned Truths from composer dock into the Journal tab",
+      "url": "chronicle-5.17.3.zip",
+      "sha256": "1da45847d92514672d35645407d43a9f2ea884e945f54b3b3583e882f9ffe86e",
+      "size": 1889340
+    },
     {
       "version": "5.17.2",
       "date": "2026-12-20",
