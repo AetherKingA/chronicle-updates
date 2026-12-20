@@ -1,6 +1,14 @@
 {
-  "latest": "6.1.0",
+  "latest": "6.1.1",
   "versions": [
+    {
+      "version": "6.1.1",
+      "date": "2026-12-20",
+      "notes": "v6.1.1: Planetary high-Tier Spiritual-Sense overwatch & proactive solo-drunk / public OpSec warning-flag intervention",
+      "url": "chronicle-6.1.1.zip",
+      "sha256": "0a56fd1228574c652bff99e0e075f94919b1f9c15975c3096fa38e181c2782bf",
+      "size": 1941744
+    },
     {
       "version": "6.1.0",
       "date": "2026-12-20",
