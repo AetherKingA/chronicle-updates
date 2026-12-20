@@ -1,6 +1,14 @@
 {
-  "latest": "6.1.1",
+  "latest": "7.0.0",
   "versions": [
+    {
+      "version": "7.0.0",
+      "date": "2026-12-20",
+      "notes": "v7.0.0: Decentered Autonomous World-Sim Engine (engine-world-sim.js), Scene-Scoped Prompt Diet, world_sim_director, Two-Way Personal AI Comms & EmpireNet, Commitments & Physical Carryover, Persistent Great-Power Minkalla Rival Squads, and World Pulse UI",
+      "url": "chronicle-7.0.0.zip",
+      "sha256": "cf97f8969217a9a1cd88411f8a6423b03603023ca97a82b0a89abc5c6a1cccbe",
+      "size": 1980834
+    },
     {
       "version": "6.1.1",
       "date": "2026-12-20",
