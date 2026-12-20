@@ -1,6 +1,14 @@
 {
-  "latest": "5.18.0",
+  "latest": "7.0.0",
   "versions": [
+    {
+      "version": "7.0.0",
+      "date": "2026-12-20",
+      "notes": "v6.0.0: Book-6 Minkalla Planetary Crucible Overhaul — open multi-day floors, Genesis Energy & Tier-11 Floor-7 Flexible Innate Skill Slot, 2-tier Standard vs. Apex Hidden trials, Book-6 Challenge Rooms, Live Crucible Dashboard with narrated story-turn chips, 100% floor-law parity, pre-Minkalla timeline/appointment fixes, and post-Minkalla squad uncap",
+      "url": "chronicle-7.0.0.zip",
+      "sha256": "2f4f4e5370570fa4f4d72a1eea2c208d503d5d32eeb2b3f1288267b8d4fb730c",
+      "size": 1916028
+    },
     {
       "version": "5.18.0",
       "date": "2026-12-20",
