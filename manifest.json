@@ -1,6 +1,14 @@
 {
-  "latest": "5.17.1",
+  "latest": "5.17.2",
   "versions": [
+    {
+      "version": "5.17.2",
+      "date": "2026-12-20",
+      "notes": "v5.17.2: Remove all tariff/barstock filler, add 3-tier Crown-cleared ripple epistemics, fix montage stutter & chain bloat, and arm Tier-50 deterrence Royal subtext",
+      "url": "chronicle-5.17.2.zip",
+      "sha256": "daa69c1b700b4f642796b81d91fa953e697130f31378271c4f2143a04cf0b11c",
+      "size": 1889126
+    },
     {
       "version": "5.17.1",
       "date": "2026-12-20",
