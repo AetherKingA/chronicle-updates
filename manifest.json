@@ -1,6 +1,14 @@
 {
-  "latest": "7.0.5",
+  "latest": "7.0.6",
   "versions": [
+    {
+      "version": "7.0.6",
+      "date": "2026-12-21",
+      "notes": "Add explicit Create Original Intent vs Claim Tested (1.5x) buttons on Tier 16 milestone banner (no hidden create: prefix) and unclip Intent + maturity conceptScale scaling up to 5.0x",
+      "url": "chronicle-7.0.6.zip",
+      "sha256": "9c0a7aa32dcddb1a1622e4416efe50616b4b21961c33646056ad23187509846e",
+      "size": 1992438
+    },
     {
       "version": "7.0.5",
       "date": "2026-12-21",
