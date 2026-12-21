@@ -1,6 +1,14 @@
 {
-  "latest": "7.0.3",
+  "latest": "7.0.4",
   "versions": [
+    {
+      "version": "7.0.4",
+      "date": "2026-12-21",
+      "notes": "Wire Flexible Innate Skill Slot (0-day non-destructive swap/unflex), add Core -> Innate deepening + 10% Innate combat authority, export Rules.ascensionModsOf, show Innate counter & real day estimates in Spirit Space UI",
+      "url": "chronicle-7.0.4.zip",
+      "sha256": "bb137ccb74205d9dafae22e6b4db96d235189312096c506e648f71cb74fbeeec",
+      "size": 1990729
+    },
     {
       "version": "7.0.3",
       "date": "2026-12-21",
