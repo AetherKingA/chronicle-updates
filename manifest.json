@@ -1,6 +1,14 @@
 {
-  "latest": "7.2.2",
+  "latest": "7.2.3",
   "versions": [
+    {
+      "version": "7.2.3",
+      "date": "2026-12-21",
+      "notes": "v7.2.3: Dynamic PoA honorific progression (Pather -> Ascender -> Ascender Duke) across all prompts & charters plus book-canon Completed Ascender prestige & Realm deterrence guidance",
+      "url": "chronicle-7.2.3.zip",
+      "sha256": "66c4fb1520605036dd84e8546ff3ad2d92201ca73bcea8595bacf3ecefadc004",
+      "size": 2034131
+    },
     {
       "version": "7.2.2",
       "date": "2026-12-21",
