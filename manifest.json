@@ -1,6 +1,14 @@
 {
-  "latest": "7.0.1",
+  "latest": "7.0.2",
   "versions": [
+    {
+      "version": "7.0.2",
+      "date": "2026-12-21",
+      "notes": "v7.0.2: Exempt Minkalla & Tournament combat from orphaned town-spar cleaner (fixes Floor 6 Mirror-Self and PvP fights) and reset/clamp sustenance fatigue on Minkalla Safe-Area Rest & load",
+      "url": "chronicle-7.0.2.zip",
+      "sha256": "38ee3837c8fecebb35f67bfdc81f92fcf0b63f439c03cd5243274b2182fe1eb1",
+      "size": 1986487
+    },
     {
       "version": "7.0.1",
       "date": "2026-12-20",
