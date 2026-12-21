@@ -1,6 +1,14 @@
 {
-  "latest": "7.2.3",
+  "latest": "7.3.0",
   "versions": [
+    {
+      "version": "7.3.0",
+      "date": "2026-12-21",
+      "notes": "v7.3.0: Royal Projects, 4-stage Planetary Tier-Up, 5-tab Sovereign Duchy Court (Realm modal), Two-Ledger Economy (Capital T33 + Provincial Duke-Tier), Interactive Vassal Nobles, Emperor Vault Relics QoL, and 12 Realm/Crafting fixes",
+      "url": "chronicle-7.3.0.zip",
+      "sha256": "986ce25e335a3d7fa14fec4f432406f5069c32361c3050dd13ed2dbbd5958aaa",
+      "size": 2086091
+    },
     {
       "version": "7.2.3",
       "date": "2026-12-21",
