@@ -1,6 +1,14 @@
 {
-  "latest": "7.0.4",
+  "latest": "7.0.5",
   "versions": [
+    {
+      "version": "7.0.5",
+      "date": "2026-12-21",
+      "notes": "Raise Immortal-vs-Immortal initiative priority gap to +6 Tiers, add Speed-Up & DEX/Senses reflex initiative matching, add prepositions (onto/under/beneath) to repetition stopwords, and strip leaked model self-audit checklists",
+      "url": "chronicle-7.0.5.zip",
+      "sha256": "b75046f1e0531a5e00de3b19dcda45c95e582cee1b4984fd6603ed79d867ee7b",
+      "size": 1992040
+    },
     {
       "version": "7.0.4",
       "date": "2026-12-21",
