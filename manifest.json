@@ -1,6 +1,14 @@
 {
-  "latest": "7.0.2",
+  "latest": "7.0.3",
   "versions": [
+    {
+      "version": "7.0.3",
+      "date": "2026-12-21",
+      "notes": "Fix 0-Mana skill cost collapse via multiplicative stacking (85% max cut), retire stale Minkalla interior ripples/arcGoal/staging squads on exit, purge dueDay=1 ghost commitments, and guard against duplicate Challenge Rooms",
+      "url": "chronicle-7.0.3.zip",
+      "sha256": "77edcf7fece40efe06dfb490a18f6a854d40bc54081ada9cdf660716bfccfe4a",
+      "size": 1988714
+    },
     {
       "version": "7.0.2",
       "date": "2026-12-21",
