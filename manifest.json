@@ -1,6 +1,14 @@
 {
-  "latest": "7.0.6",
+  "latest": "7.1.0",
   "versions": [
+    {
+      "version": "7.1.0",
+      "date": "2026-12-21",
+      "notes": "v7.1.0: Bonded beast Essence Ward unlock & Emily Tier 20 catch-up (+Shifted Form Aether Ascendant), Post-Minkalla Immortal Era World-Sim/Ripple/Timeline transition, Private Rift exit secrecy & active-room skip guard, smart Mind Over Matter free-cast priority, exact Train-to-Max solver, UI breakthrough handoff, Planet Tier cap & Mute-Kurt prompt pins, Crown-Sealed Places OpSec scrub, accurate Genesis Marrow Filter & stacked auto-loot",
+      "url": "chronicle-7.1.0.zip",
+      "sha256": "7179d2ecf5d4c822d042aa12de599ac22f6cd8c0e2fd7c45edc5bc2d2929a4d6",
+      "size": 1996980
+    },
     {
       "version": "7.0.6",
       "date": "2026-12-21",
