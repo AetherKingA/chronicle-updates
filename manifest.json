@@ -1,6 +1,14 @@
 {
-  "latest": "7.2.0",
+  "latest": "7.2.1",
   "versions": [
+    {
+      "version": "7.2.1",
+      "date": "2026-12-21",
+      "notes": "v7.2.1: Enforce canon Queen Tur'stal (she/her) across prompts, streamed prose sanitizer & save migration, plus Crown-Sealed Rift scrub in Quest Book prompt details",
+      "url": "chronicle-7.2.1.zip",
+      "sha256": "bca4f5cc48393158d4b671c1870a31020d52cfa7a7e0a0b31d46a09e34f14059",
+      "size": 2031156
+    },
     {
       "version": "7.2.0",
       "date": "2026-12-21",
