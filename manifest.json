@@ -1,6 +1,14 @@
 {
-  "latest": "7.1.0",
+  "latest": "7.2.0",
   "versions": [
+    {
+      "version": "7.2.0",
+      "date": "2026-12-21",
+      "notes": "v7.2.0: Deep Slice-of-Life RPG/Sim (Planetary Estates & Portable Spatial Manor with 10 upgradable rooms, staff roster, weekly income/upkeep ledger, cellar aging casks & Spirit Garden; 6 multi-tier non-combat hobbies with 24-recipe book, custom recipes, pantry & fine arts gallery; 7-template Hangout Planner with full World-Sim realism; Organic Sparks with strict guardrails, platonic lock, gifting & milestones; permanent bulk-sell full-stack itemsRemoved fix)",
+      "url": "chronicle-7.2.0.zip",
+      "sha256": "e17ff7610526b6c271a5bd2ca089a526a275db72d06b5e67c06b8dc737b3a6b8",
+      "size": 2030254
+    },
     {
       "version": "7.1.0",
       "date": "2026-12-21",
