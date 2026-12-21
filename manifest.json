@@ -1,6 +1,14 @@
 {
-  "latest": "7.2.1",
+  "latest": "7.2.2",
   "versions": [
+    {
+      "version": "7.2.2",
+      "date": "2026-12-21",
+      "notes": "v7.2.2: Book-canon Imperial Unity on Path security for King Rusty, Queen Tur'stal & pragmatic Duke Frederic, dynamic Ripple Advisor truce/faction-standing memory, Crown-Sealed Active Chronicle OpSec scrub & Bond-tier boilerplate lint fix",
+      "url": "chronicle-7.2.2.zip",
+      "sha256": "cda6b7f7f6040db6d960647faf989d3f4a42a4319bdcdea95870de4d9bb81c79",
+      "size": 2032818
+    },
     {
       "version": "7.2.1",
       "date": "2026-12-21",
