@@ -1,6 +1,14 @@
 {
-  "latest": "8.1.1",
+  "latest": "8.1.2",
   "versions": [
+    {
+      "version": "8.1.2",
+      "date": "2026-12-23",
+      "notes": "v8.1.2: The story no longer scrolls down while it is written. Council seats, shortages and living conditions show what they cost and bring, a law can be tried before you decree it, planets sort by growth and newcomers, and promises have their own page.",
+      "url": "chronicle-8.1.2.zip",
+      "sha256": "13522f2bd3dbb00541d504b55895a3109a82d502909ba3f0c79518524941c9b6",
+      "size": 3197912
+    },
     {
       "version": "8.1.1",
       "date": "2026-12-23",
