@@ -1,6 +1,14 @@
 {
-  "latest": "8.5.0",
+  "latest": "8.5.1",
   "versions": [
+    {
+      "version": "8.5.1",
+      "date": "2026-12-23",
+      "notes": "v8.5.1: A palace hall is paid only once, however it is told. Leaving the palace ends the audience, and whoever you put off comes back another day.",
+      "url": "chronicle-8.5.1.zip",
+      "sha256": "aca563a686ce625abfa94b92cc0f3dd1085bee514e34c7051b228b242f37b6e3",
+      "size": 3315315
+    },
     {
       "version": "8.5.0",
       "date": "2026-12-23",
