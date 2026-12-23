@@ -1,6 +1,14 @@
 {
-  "latest": "8.1.2",
+  "latest": "8.2.0",
   "versions": [
+    {
+      "version": "8.2.0",
+      "date": "2026-12-23",
+      "notes": "v8.2.0: Your home has a page of its own: the people of the house, evenings at your table, bottles put away for a day you name, and what you planted. Going home, dinner and the night count in one message.",
+      "url": "chronicle-8.2.0.zip",
+      "sha256": "6187abd468ef7e04044959c3bf42e9dbab5883fad68eef973434b59ee642aa46",
+      "size": 3221005
+    },
     {
       "version": "8.1.2",
       "date": "2026-12-23",
