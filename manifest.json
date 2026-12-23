@@ -1,6 +1,14 @@
 {
-  "latest": "8.4.0",
+  "latest": "8.5.0",
   "versions": [
+    {
+      "version": "8.5.0",
+      "date": "2026-12-23",
+      "notes": "v8.5.0: Your palace is alive. People work there and have lives of their own, you hold audience and answer real matters in your own words, order halls, and let friends and lords stay.",
+      "url": "chronicle-8.5.0.zip",
+      "sha256": "96a8c7e993fce84831685056c4ca4bb2b16433743e0a109de726a647b6251849",
+      "size": 3313373
+    },
     {
       "version": "8.4.0",
       "date": "2026-12-23",
