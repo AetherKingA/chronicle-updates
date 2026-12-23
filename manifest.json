@@ -1,6 +1,14 @@
 {
-  "latest": "8.5.1",
+  "latest": "8.6.0",
   "versions": [
+    {
+      "version": "8.6.0",
+      "date": "2026-12-23",
+      "notes": "v8.6.0: The tea house is open, with a host, regulars, talk and your own tea on the menu. Hang trophies in your gallery with the story of how you won them, and collect books, some of them worth an evening.",
+      "url": "chronicle-8.6.0.zip",
+      "sha256": "012eef1e598fa0ddd7bddaf2406bfe5c539f4fb21a5698d720a312537ea33c76",
+      "size": 3332211
+    },
     {
       "version": "8.5.1",
       "date": "2026-12-23",
