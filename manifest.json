@@ -1,6 +1,14 @@
 {
-  "latest": "8.7.2",
+  "latest": "8.7.3",
   "versions": [
+    {
+      "version": "8.7.3",
+      "date": "2026-12-23",
+      "notes": "v8.7.3: Stones you pay for a great work reach the work, however you say it.",
+      "url": "chronicle-8.7.3.zip",
+      "sha256": "49d9f9568b0ed084e8e8f67a4da38b405212e3d280a737d9b0bfea58d8a06f2a",
+      "size": 3360415
+    },
     {
       "version": "8.7.2",
       "date": "2026-12-23",
