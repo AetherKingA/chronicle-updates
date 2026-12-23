@@ -1,6 +1,14 @@
 {
-  "latest": "8.1.0",
+  "latest": "8.1.1",
   "versions": [
+    {
+      "version": "8.1.1",
+      "date": "2026-12-23",
+      "notes": "v8.1.1: Money you hand over for a ransom or a release counts once, whoever took it, and comes back at once if it is no longer needed. Before days are skipped you hear which promised meeting you would miss, and a mere question about time passes none. People you never met have a Tier that suits them.",
+      "url": "chronicle-8.1.1.zip",
+      "sha256": "de66292f0ecf4a5a6ab9c2397cd52c39c0c3e318d0c776c00a24fcf5c7225a46",
+      "size": 3184855
+    },
     {
       "version": "8.1.0",
       "date": "2026-12-23",
