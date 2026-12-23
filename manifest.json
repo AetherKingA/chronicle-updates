@@ -1,6 +1,14 @@
 {
-  "latest": "8.7.0",
+  "latest": "8.7.1",
   "versions": [
+    {
+      "version": "8.7.1",
+      "date": "2026-12-23",
+      "notes": "v8.7.1: Whatever you must know about your business, your ship's crew or your halls is told even after a long absence, and you get time to answer. A trophy you take down is one trophy. Businesses can be bought on Verdant Reach too, and your tea house is there the moment you speak of it.",
+      "url": "chronicle-8.7.1.zip",
+      "sha256": "72979c4d61329809f6d94426f899ba2c9e8bfdf3763ebd13c59f5d203a1aa493",
+      "size": 3359805
+    },
     {
       "version": "8.7.0",
       "date": "2026-12-23",
