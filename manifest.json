@@ -1,6 +1,14 @@
 {
-  "latest": "8.7.3",
+  "latest": "8.8.0",
   "versions": [
+    {
+      "version": "8.8.0",
+      "date": "2026-12-23",
+      "notes": "v8.8.0: Gear made to order, training moments and your Intent, trouble in flight, new bosses and rifts, a seneschal who learns, posts you invent count, and companions who hold back while you talk.",
+      "url": "chronicle-8.8.0.zip",
+      "sha256": "d2e8f00a5dd57c66d9f74b824dfb7434ad2a154cf672c0c0f3fe85eeb9d3d91e",
+      "size": 3490562
+    },
     {
       "version": "8.7.3",
       "date": "2026-12-23",
