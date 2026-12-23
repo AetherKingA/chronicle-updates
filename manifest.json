@@ -1,6 +1,14 @@
 {
-  "latest": "8.6.0",
+  "latest": "8.7.0",
   "versions": [
+    {
+      "version": "8.7.0",
+      "date": "2026-12-23",
+      "notes": "v8.7.0: A business of your own. Buy or found an inn, a smithy, an apothecary or a trading house, whole or a share, and haggle over it. Somebody runs it for you, and losses never touch your purse.",
+      "url": "chronicle-8.7.0.zip",
+      "sha256": "454887f5390bd83796440dc32af98cdaf36898c0a0bb6c445ce6d73fc0baab4f",
+      "size": 3356125
+    },
     {
       "version": "8.6.0",
       "date": "2026-12-23",
