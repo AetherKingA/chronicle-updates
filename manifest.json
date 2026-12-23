@@ -1,6 +1,14 @@
 {
-  "latest": "8.7.1",
+  "latest": "8.7.2",
   "versions": [
+    {
+      "version": "8.7.2",
+      "date": "2026-12-23",
+      "notes": "v8.7.2: If you sell your business and somebody pays you other money in the same moment, both are booked for what they are.",
+      "url": "chronicle-8.7.2.zip",
+      "sha256": "ebab4878d12a93c7ff0cf74182e02e9e1c8bccd4e35ef85dd464b91a17c27781",
+      "size": 3359870
+    },
     {
       "version": "8.7.1",
       "date": "2026-12-23",
