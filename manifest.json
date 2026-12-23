@@ -1,6 +1,14 @@
 {
-  "latest": "7.3.0",
+  "latest": "8.0.0",
   "versions": [
+    {
+      "version": "8.0.0",
+      "date": "2026-12-23",
+      "notes": "v8.0.0: Your life as a duke. A living court with lords, seneschal, council and laws in your own words; sixty planets with their own people, income and costs, as a sortable list and a calmer map; one treasury in Tier 25 stones, trade, deals and open rests; seasons, letters, visits and promises that are kept; new screens for you, your people, your diary and your duchy; nothing of yours is spent or given away without your yes; automatic backups of your saves.",
+      "url": "chronicle-8.0.0.zip",
+      "sha256": "c553d7cb9bd6f7d99b517c30bf2c15d7fb966f88135b21b50d210b2494155bba",
+      "size": 3110295
+    },
     {
       "version": "7.3.0",
       "date": "2026-12-21",
