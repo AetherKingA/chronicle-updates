@@ -1,6 +1,14 @@
 {
-  "latest": "8.0.0",
+  "latest": "8.0.1",
   "versions": [
+    {
+      "version": "8.0.1",
+      "date": "2026-12-23",
+      "notes": "v8.0.1: The price named last is the price you pay when you haggle. Laws show what they change, who gains and who loses, and what they cost a month. Great works and raising a sector show effect, price and time. Aurelia Prime has rifts of its own and the Emperor's grant stands apart. Many small repairs.",
+      "url": "chronicle-8.0.1.zip",
+      "sha256": "be81600c4cd5bd0befa819351e58f72bb1be415b1231b30812ff0d430ed84948",
+      "size": 3120118
+    },
     {
       "version": "8.0.0",
       "date": "2026-12-23",
