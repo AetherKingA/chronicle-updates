@@ -1,6 +1,14 @@
 {
-  "latest": "8.3.0",
+  "latest": "8.4.0",
   "versions": [
+    {
+      "version": "8.4.0",
+      "date": "2026-12-23",
+      "notes": "v8.4.0: A new map: the world you are on, drawn, and the stars around it, with ways, hours and prices. Your ship has a page of its own: its look in your words, rooms that do something, and a crew of people.",
+      "url": "chronicle-8.4.0.zip",
+      "sha256": "43abd48387ffa19cc211eec912537c1a26c604037264af90a464d4aac4635cf5",
+      "size": 3294912
+    },
     {
       "version": "8.3.0",
       "date": "2026-12-23",
