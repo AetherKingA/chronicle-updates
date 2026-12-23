@@ -1,6 +1,14 @@
 {
-  "latest": "8.0.1",
+  "latest": "8.1.0",
   "versions": [
+    {
+      "version": "8.1.0",
+      "date": "2026-12-23",
+      "notes": "v8.1.0: People who act in your name. Ask somebody you trust, in your own words, to see to it that your laws are kept, to look into trouble or only to look. They or their master may say yes, no or yes with a condition; they write to you, can be tempted, trained, hurt or lost, and what they tell you is not always the whole truth. The flame from Minkalla asks you for a name. Conditions you set stand in your contracts, haggling counts for loans and first payments too, and waiting for a letter wakes you when it comes.",
+      "url": "chronicle-8.1.0.zip",
+      "sha256": "1dd29f538c5b4ed5019b2414ee7f650669969316c3ef276d8c8deeb13bca1e26",
+      "size": 3182140
+    },
     {
       "version": "8.0.1",
       "date": "2026-12-23",
