@@ -1,6 +1,14 @@
 {
-  "latest": "8.10.0",
+  "latest": "8.11.0",
   "versions": [
+    {
+      "version": "8.11.0",
+      "date": "2026-12-24",
+      "notes": "v8.11.0: Whoever you summon really comes or tells you why not, you see the names first, your seneschal knows every open order, and the story knows who is fighting whom.",
+      "url": "chronicle-8.11.0.zip",
+      "sha256": "1ceee585199b6727a19bf9020f94171089053e56c7a5354c58d532bb2d831ba3",
+      "size": 3560049
+    },
     {
       "version": "8.10.0",
       "date": "2026-12-24",
