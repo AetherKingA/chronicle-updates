@@ -1,6 +1,14 @@
 {
-  "latest": "8.8.0",
+  "latest": "8.9.0",
   "versions": [
+    {
+      "version": "8.9.0",
+      "date": "2026-12-24",
+      "notes": "v8.9.0: Real bets with stakes on both sides, buildings and people from friends, a Trade Minister who earns, cast spells are cast, practice swords in dry spars, faster ways from small worlds.",
+      "url": "chronicle-8.9.0.zip",
+      "sha256": "c8b8ed2d9f154f567a41c91341fa6a7973c8c82d8377334eb4ee1f24d6000967",
+      "size": 3523642
+    },
     {
       "version": "8.8.0",
       "date": "2026-12-23",
