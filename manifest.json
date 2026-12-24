@@ -1,6 +1,14 @@
 {
-  "latest": "8.11.0",
+  "latest": "8.12.0",
   "versions": [
+    {
+      "version": "8.12.0",
+      "date": "2026-12-24",
+      "notes": "v8.12.0: You can create an Aspect, the step after your Intent: your own Truth, your anchor, one attempt in three steps, and a space of your own in a fight.",
+      "url": "chronicle-8.12.0.zip",
+      "sha256": "caafd5f7a45fde4d8bbca8429ed0c9e12dd7bf60058b403666cd195f10379cb2",
+      "size": 3591882
+    },
     {
       "version": "8.11.0",
       "date": "2026-12-24",
