@@ -1,6 +1,14 @@
 {
-  "latest": "8.9.0",
+  "latest": "8.10.0",
   "versions": [
+    {
+      "version": "8.10.0",
+      "date": "2026-12-24",
+      "notes": "v8.10.0: Your capital is a safe place, the Emperor's Ward-Seed is shown, people you tie up are prisoners, the story always knows your seneschal, owed days ask first.",
+      "url": "chronicle-8.10.0.zip",
+      "sha256": "24a4437f2321416c319448f6cf944bfaf4758f5bad73b276436d2dae03a119b3",
+      "size": 3542717
+    },
     {
       "version": "8.9.0",
       "date": "2026-12-24",
