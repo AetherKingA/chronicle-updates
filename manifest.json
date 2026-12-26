@@ -1,6 +1,14 @@
 {
-  "latest": "8.13.0",
+  "latest": "8.14.0",
   "versions": [
+    {
+      "version": "8.14.0",
+      "date": "2026-12-27",
+      "notes": "Tiered Ships (hull Tiers, chaotic-space speed & overdrive fuel fallback, orbital scanner evasion vs planet Tier, scaled room slots & flight deterrence/mitigation, canon hull pricing) and free priority Ascender Duke teleport platforms.",
+      "url": "chronicle-8.14.0.zip",
+      "sha256": "57f754bf6653efd49b29eacc0fa12f1078b2284fc79a5d4a8721a0c0cd864198",
+      "size": 3603918
+    },
     {
       "version": "8.13.0",
       "date": "2026-12-26",
