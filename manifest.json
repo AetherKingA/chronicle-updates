@@ -1,6 +1,14 @@
 {
-  "latest": "8.12.1",
+  "latest": "8.13.0",
   "versions": [
+    {
+      "version": "8.13.0",
+      "date": "2026-12-26",
+      "notes": "The new pages (You, People, Duchy, Map, Home, diary) now work on the phone. A lord's unanswered complaint about an envoy no longer raises his loyalty.",
+      "url": "chronicle-8.13.0.zip",
+      "sha256": "eeadb6e3fc8815e8214a0aa6386eadd4295bd9c1b5e2eb1ac99b36aa0422ce7b",
+      "size": 3596760
+    },
     {
       "version": "8.12.1",
       "date": "2026-12-24",
