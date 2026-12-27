@@ -1,6 +1,14 @@
 {
-  "latest": "8.16.0",
+  "latest": "8.17.0",
   "versions": [
+    {
+      "version": "8.17.0",
+      "date": "2026-12-27",
+      "notes": "3-Mode Combat System (Classic, Open-Book Guided Tactical with map/enemy dossiers/full moves/preview-confirm, Arcade EZ) + independent Instant Rifts toggle",
+      "url": "chronicle-8.17.0.zip",
+      "sha256": "224c610bde13baf18bba22457e9f9bef4537f3e546034934538a2667620df6c3",
+      "size": 3687625
+    },
     {
       "version": "8.16.0",
       "date": "2026-12-27",
