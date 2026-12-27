@@ -1,6 +1,14 @@
 {
-  "latest": "8.15.0",
+  "latest": "8.16.0",
   "versions": [
+    {
+      "version": "8.16.0",
+      "date": "2026-12-27",
+      "notes": "Add toggleable EZ Combat Mode (4-button HUD, exact HP/damage feedback, tier-gated assist, and instant zero-flavor-text PoA Rifts)",
+      "url": "chronicle-8.16.0.zip",
+      "sha256": "a8d706eb957c491287e6c35147137090120ccb6129a06bc7f358ecb85fe0298c",
+      "size": 3675653
+    },
     {
       "version": "8.15.0",
       "date": "2026-12-27",
