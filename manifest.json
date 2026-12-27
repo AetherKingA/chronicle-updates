@@ -1,6 +1,14 @@
 {
-  "latest": "8.17.1",
+  "latest": "8.17.2",
   "versions": [
+    {
+      "version": "8.17.2",
+      "date": "2026-12-27",
+      "notes": "Fix disappearing combat UI after Instant-Rift retreat (proper player/dm chronicle summary fields + retreatActiveRift scene.situation sync), add Room-1 Rift exit warning in Guided Preview, and recognize 'take healing supplies' mid-combat",
+      "url": "chronicle-8.17.2.zip",
+      "sha256": "d9427adc4b011d61b409d0b7c5625df481a77b1162037ec1e8a66274efcd7dcc",
+      "size": 3688817
+    },
     {
       "version": "8.17.1",
       "date": "2026-12-27",
