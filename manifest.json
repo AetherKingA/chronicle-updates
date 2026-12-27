@@ -1,6 +1,14 @@
 {
-  "latest": "8.17.0",
+  "latest": "8.17.1",
   "versions": [
+    {
+      "version": "8.17.1",
+      "date": "2026-12-27",
+      "notes": "Fix Guided Tactical Combat layout: proper Hex Map SVG scaling, compact scrollable 2-column dashboard, collapse/expand button, Show notes header clearance, and clean move card badges",
+      "url": "chronicle-8.17.1.zip",
+      "sha256": "ce6a6f9e81068ae9b35f8a33b06596401620f53d70ab83f5b62d737e92e21552",
+      "size": 3688201
+    },
     {
       "version": "8.17.0",
       "date": "2026-12-27",
