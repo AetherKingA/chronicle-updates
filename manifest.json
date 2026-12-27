@@ -1,6 +1,14 @@
 {
-  "latest": "8.14.0",
+  "latest": "8.14.1",
   "versions": [
+    {
+      "version": "8.14.1",
+      "date": "2026-12-27",
+      "notes": "Fix 6 engine bugs: open field-report wording for untargeted investigations, boot-order treasury hookup before first turn, accurate essence-full detection during potency growth, untimed appointment travel guard, minor-noble title-revoke guard, and on-site punished noble dismissal.",
+      "url": "chronicle-8.14.1.zip",
+      "sha256": "0210ef28934f2ab7307d71ffd499ada6d88f5ce23b889380a9f52088e47b8684",
+      "size": 3604510
+    },
     {
       "version": "8.14.0",
       "date": "2026-12-27",
