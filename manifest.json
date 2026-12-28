@@ -1,6 +1,14 @@
 {
-  "latest": "8.18.0",
+  "latest": "8.18.1",
   "versions": [
+    {
+      "version": "8.18.1",
+      "date": "2026-12-28",
+      "notes": "Fix cleared Rift room respawn loop, non-canon NPC Blood Manipulation, stripParry miss wording, rival loss double-count, and late completed commitment sync",
+      "url": "chronicle-8.18.1.zip",
+      "sha256": "dd18b4dc4b3cfe5d6ac8b62c36053f5af929ffd7c666890e95b8cdb37914e536",
+      "size": 3713135
+    },
     {
       "version": "8.18.0",
       "date": "2026-12-28",
