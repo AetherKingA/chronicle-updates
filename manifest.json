@@ -1,6 +1,14 @@
 {
-  "latest": "8.17.2",
+  "latest": "8.18.0",
   "versions": [
+    {
+      "version": "8.18.0",
+      "date": "2026-12-28",
+      "notes": "Full Life & Estates editorial rebuild, world-scaled real estate pricing, prose-first multi-world actions, lower-tier Credit sale fix, and overnight sleep reset fix",
+      "url": "chronicle-8.18.0.zip",
+      "sha256": "5be568e6e0d0ce9001dda06e1a59d48bd3753bd2c762557ab68286133b0f3b0c",
+      "size": 3712332
+    },
     {
       "version": "8.17.2",
       "date": "2026-12-27",
