@@ -1,6 +1,14 @@
 {
-  "latest": "10.0.0",
+  "latest": "11.0.0",
   "versions": [
+    {
+      "version": "11.0.0",
+      "date": "2026-12-29",
+      "notes": "v11.0.0: Full security, save/undo, v10 Living Realm & multi-world audit overhaul, <50ms tick optimization, and modular engine/UI architecture",
+      "url": "chronicle-11.0.0.zip",
+      "sha256": "c4637a1cd6b84d1e641aabdae1576648bf3c05a7fea741e8660025c24ec5d9f1",
+      "size": 4235010
+    },
     {
       "version": "10.0.0",
       "date": "2026-12-29",
