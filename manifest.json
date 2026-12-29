@@ -1,6 +1,14 @@
 {
-  "latest": "11.0.2",
+  "latest": "11.1.0",
   "versions": [
+    {
+      "version": "11.1.0",
+      "date": "2026-12-29",
+      "notes": "Add fast pre-turn canon lore planner and PoA anti-drift guard",
+      "url": "chronicle-11.1.0.zip",
+      "sha256": "139bcfb74c837a2dadbd5d6c92edd0991472ae03df432f4da041d9e4b128d87b",
+      "size": 4253372
+    },
     {
       "version": "11.0.2",
       "date": "2026-12-29",
