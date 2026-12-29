@@ -1,6 +1,14 @@
 {
-  "latest": "11.0.1",
+  "latest": "11.0.2",
   "versions": [
+    {
+      "version": "11.0.2",
+      "date": "2026-12-29",
+      "notes": "v11.0.2: Fix DM calendar timeline to match Chronicle Day clock pill (stop Day 22/23/24/25 month-day drift), add mid-combat pack weapon draw & Pass-2 carry visibility, allow selling Living Treasures cleanly, use real companion stats in spars & dedupe companion journal entries, alias newCharacters, clean item-name truncation & auto-heal expired healing cooldowns",
+      "url": "chronicle-11.0.2.zip",
+      "sha256": "b4130c42fc7fde06a34b220ae8a3f4d4a4632d9d56f3b4d14969bcfe3058189e",
+      "size": 4243680
+    },
     {
       "version": "11.0.1",
       "date": "2026-12-29",
