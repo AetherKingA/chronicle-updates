@@ -1,6 +1,14 @@
 {
-  "latest": "11.0.0",
+  "latest": "11.0.1",
   "versions": [
+    {
+      "version": "11.0.1",
+      "date": "2026-12-29",
+      "notes": "v11.0.1: Lock discovered/attempted Rift tiers, exclude kitchenettes from Rift hubs, fix T2-T4 stone pricing & medical consumables, auto-equip replacement weapons, add full inventory/Rift context to Ask mode, alias newLocation/presentNPCs, expire stale arcGoal/dmBlueprint, clean canon skill descs & auto-migrate legacy saves",
+      "url": "chronicle-11.0.1.zip",
+      "sha256": "07e52488deb60d825128f3627aa769f5acdb616bbf4d4c05be9caf838f191f8e",
+      "size": 4240323
+    },
     {
       "version": "11.0.0",
       "date": "2026-12-29",
