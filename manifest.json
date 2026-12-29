@@ -1,6 +1,14 @@
 {
-  "latest": "9.0.0",
+  "latest": "10.0.0",
   "versions": [
+    {
+      "version": "10.0.0",
+      "date": "2026-12-29",
+      "notes": "Major Under-Tier-25 PoA Content Sweep (24 circuit worlds, Vassal War & T15-24 Immortal Pather arcs, 12 T4-23 shaped bosses, 8 wandering foes, 6 early Great Rifts, 772 de-duplicated Rifts + 12 wild biomes, tier-indexed 867-skill codex, 22 Concept Aspects, 28 Named Weaves, 180 de-cloned Epics, 6 non-combat T3 laws, 8 beast evolution trees + humanoid roles, 18 mentors, 58 characters, T0-24 Forge Workbench/Growth Gear + 96 recipes + 72 delver gear pieces + 8 regional smiths) and end-to-end PoA clinic healer / wound-healing system fix.",
+      "url": "chronicle-10.0.0.zip",
+      "sha256": "dfa733d7715743d67a18c452a17c5d79bb0858af3896e2cd63c46c5b5ac71481",
+      "size": 4174447
+    },
     {
       "version": "9.0.0",
       "date": "2026-12-29",
