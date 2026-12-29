@@ -1,6 +1,14 @@
 {
-  "latest": "8.18.1",
+  "latest": "9.0.0",
   "versions": [
+    {
+      "version": "9.0.0",
+      "date": "2026-12-29",
+      "notes": "Major Path of Ascension expansion: The Greater Realm (foreign hubs, Cold War diplomacy, Great Power Auctions & Conclaves, uncharted Chaotic Space ruins), Sovereign Craft & Horizon (Tier 15+ Spirit Skill forging/cracking/merging, Kurt/Luna/Waters habit-reading Master Bouts, Deep Aperology playable Custom Trial Rifts & Rift Mutations, Tier 35-50 Pillar/Domain/Regency/Higher Realm Ascension), Living Legacy (Ducal PlayPen Academy, aging cohorts, Oskerra First Generation, House/Heir/Regent & Cultural Imprints), and The Pather's Road (Tiers 0-24 PlayPen cohorts, published rating recruiters, Masked Persona Dual-Identity Heat, expanded Tier 10 Tournament & Minkalla diplomacy, and Tier 25 Duchy Charter).",
+      "url": "chronicle-9.0.0.zip",
+      "sha256": "5e1669d6bb5aff61e4e5f2cc69eaf129385751a63337d7bd39c3f850c7b8654d",
+      "size": 3878927
+    },
     {
       "version": "8.18.1",
       "date": "2026-12-28",
