@@ -1,6 +1,14 @@
 {
-  "latest": "11.1.1",
+  "latest": "11.2.0",
   "versions": [
+    {
+      "version": "11.2.0",
+      "date": "2026-12-30",
+      "notes": "Fix PoA Mana Stone vs Credit pricing (T3-T9 stone conversion, T4->T5 50x anchor & prose mismatch guard), trade-in net preview, and Combat-AI/sabre normalization",
+      "url": "chronicle-11.2.0.zip",
+      "sha256": "3188e1dd4f5722cc852af18eaede7591d0b749136046ba4617d39d44d612451d",
+      "size": 4255886
+    },
     {
       "version": "11.1.1",
       "date": "2026-12-30",
