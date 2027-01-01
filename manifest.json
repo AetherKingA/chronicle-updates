@@ -1,6 +1,14 @@
 {
-  "latest": "11.2.0",
+  "latest": "12.0.0",
   "versions": [
+    {
+      "version": "12.0.0",
+      "date": "2027-01-01",
+      "notes": "New world: The Tenth Million. Invent your own spells in a story with no levels, health bars or combat screen. Every world is now its own sealed instance with its own games, people, prices and rules.",
+      "url": "chronicle-12.0.0.zip",
+      "sha256": "d2c9916586ff6ae2828f4abe74ea587a41509a36883c4c67b0560b7879a6872c",
+      "size": 4431421
+    },
     {
       "version": "11.2.0",
       "date": "2026-12-30",
