@@ -1,6 +1,14 @@
 {
-  "latest": "12.1.0",
+  "latest": "12.2.0",
   "versions": [
+    {
+      "version": "12.2.0",
+      "date": "2027-01-02",
+      "notes": "Take back undoes one move in instant Rifts, Rifts write their story, steps per turn are limited, weaves are in the Guided move list, the Journal shows what your character knows, and training with someone keeps the appointment.",
+      "url": "chronicle-12.2.0.zip",
+      "sha256": "c3e8d96ea6f40ae7294d29128f381c0adb888b8e37c0617a9df0f65f8a13f5d3",
+      "size": 4492127
+    },
     {
       "version": "12.1.0",
       "date": "2027-01-02",
