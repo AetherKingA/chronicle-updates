@@ -1,6 +1,14 @@
 {
-  "latest": "12.0.0",
+  "latest": "12.1.0",
   "versions": [
+    {
+      "version": "12.1.0",
+      "date": "2027-01-02",
+      "notes": "The Dungeon Master in The Tenth Million now remembers; three years of world events; fairer danger, capture and journeys; Path of Ascension fixes; less waiting",
+      "url": "chronicle-12.1.0.zip",
+      "sha256": "d3ccd77b8e4bda903790162bb38e2e88db3d473f6448a56c7d2f3ab64413f69b",
+      "size": 4484532
+    },
     {
       "version": "12.0.0",
       "date": "2027-01-01",
